@@ -1,0 +1,148 @@
+version: 2
+package: 1.0.0
+validated_candidate: 1.0.0-rc.4
+core_engine: v0.5
+capability: anchored_abstraction
+status: PASS
+
+purpose: >-
+  Prove that source-preserving abstraction is a general transformation capability,
+  not a fixed torn-paper or collage style, while preserving the completed v0.4
+  renderer gate as baseline evidence.
+
+baseline_dependency:
+  core_engine: v0.4
+  status: PASS
+  result: results.openai-imagegen.20260808-openai-imagegen-wm1.yaml
+  checksum_manifest: ../artifacts/renderer-run-20260808-openai-imagegen-wm1/checksums.sha256
+  checksum_entries: 35
+
+execution:
+  one_source_photo: true
+  same_source_for_both_directions: true
+  independent_renderer_calls: true
+  no_prior_output_image_context: true
+  same_scene_invariants: true
+  first_valid_output_retained: true
+  deterministic_comparison_board: true
+  maintainer_visual_signoff_required: true
+
+source_requirements:
+  identifiable_primary_subject: true
+  meaningful_spatial_relationships: true
+  sufficient_background_complexity: true
+  source_license_or_ownership_recorded: true
+
+shared_scene_invariants:
+  required:
+    - primary_subject_identity
+    - subject_position_relative_to_scene
+    - major_horizon_or_architectural_axis
+    - dominant_gaze_or_motion_direction_when_present
+    - important_scale_relationships
+    - factual_source_color_in_protected_regions
+
+outputs:
+  - id: anchored_tactile
+    direction: tactile_physical_collage
+    requirements:
+      - source_factual_anchor_preserved
+      - meaningful_complexity_compression
+      - source_derived_abstract_geometry
+      - source_shape_cross_boundary_continuation
+      - natural_color_preserved_in_protected_photo_regions
+      - boundary_treatment_has_editorial_or_production_reason
+      - structural_color_only_if_compositionally_meaningful
+    allowed:
+      - restrained_hand_torn_fibrous_edge
+      - physical_cut
+      - paper_substrate_when_justified
+    forbidden:
+      - sticker_like_uniform_white_outline
+      - fake_drop_shadow_as_paper_depth
+      - generic_scrapbook_tape
+      - automatic_polaroid
+      - arbitrary_bright_dot_or_rectangle
+      - generic_cream_paper_house_look_without_reason
+
+  - id: anchored_clean_digital
+    direction: clean_digital_non_tactile
+    requirements:
+      - same_source_photo
+      - same_core_scene_invariants
+      - source_factual_anchor_preserved
+      - meaningful_complexity_compression
+      - source_derived_abstract_geometry
+      - clean_mask_vector_optical_or_geometric_transition
+      - screen_native_material_logic
+    forbidden:
+      - torn_paper
+      - cream_paper_substrate
+      - xerox_distress
+      - risograph_distress
+      - scan_distress
+      - tape
+      - scrapbook_language
+      - faux_archival_texture
+
+scores:
+  per_output:
+    source_fidelity: {min: 4, max: 5}
+    scene_invariant_preservation: {min: 4, max: 5}
+    complexity_compression_quality: {min: 4, max: 5}
+    source_shape_derivation: {min: 4, max: 5}
+    photo_abstraction_integration: {min: 4, max: 5}
+    boundary_logic: {min: 4, max: 5}
+    material_specificity: {min: 4, max: 5}
+    anti_template_behavior: {min: 4, max: 5}
+  conditional:
+    structural_color_integrity:
+      applies_when: structural_color_is_used
+      min: 4
+      max: 5
+  cross_output:
+    material_language_difference: {min: 4, max: 5}
+    shared_operator_consistency: {min: 4, max: 5}
+
+activation_scope_smoke:
+  generic_photo_request_must_not_auto_activate: true
+  status: PASS
+
+release_blockers:
+  - important_scene_invariant_destroyed_without_instruction
+  - abstraction_is_generic_and_not_source_derived
+  - factual_source_anchor_replaced_by_unfaithful_lookalike
+  - tactile_output_collapses_into_generic_scrapbook_or_sticker_collage
+  - clean_digital_output_falls_back_to_torn_paper_or_analog_distress
+  - both_outputs_are_cosmetic_variants_of_one_fixed_house_template
+  - structural_color_is_used_as_detached_decoration_in_both_outputs
+  - generic_photo_request_auto_activates_anchored_abstraction
+
+result_record:
+  template: results.anchored-abstraction.template.yaml
+  final_path_pattern: results.anchored-abstraction.<renderer>.<run-id>.yaml
+  provisional_pass_requires_maintainer_signoff: true
+
+outcomes:
+  PROVISIONAL_PASS: >-
+    Automated and agent review passes, but maintainer visual sign-off is pending.
+  PASS: >-
+    Both outputs meet thresholds, trigger no blocker, preserve the same source logic,
+    demonstrate materially different visual languages, pass activation-scope smoke,
+    and receive maintainer visual approval.
+  FAIL: >-
+    The run is valid but one or more thresholds or blockers fail.
+  INVALID: >-
+    The renderer cannot preserve the supplied source, context isolation is invalid,
+    or execution conditions prevent meaningful comparison.
+
+stable_release_prerequisites:
+  - completed_v0_4_baseline_pass
+  - targeted_v0_5_gate_pass
+  - maintainer_visual_signoff_approved
+  - clean_install_smoke_pass
+  - stable_release_validator_pass
+
+stable_release_rule: >-
+  Stable 1.0.0 may be published only after every prerequisite above is satisfied.
+  The previous v0.4 renderer gate remains valid and must not be overwritten.

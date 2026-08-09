@@ -1,0 +1,182 @@
+schema_version: 1
+package_version: 1.0.0
+evaluated_candidate_version: 1.0.0-rc.4
+core_engine_version: v0.5
+capability: anchored_abstraction
+run_id: 20260808-openai-imagegen-aa1
+run_date: 2026-08-08
+
+renderer:
+  name: OpenAI built-in image generation
+  version_or_date: "model identifier not exposed; executed 2026-08-08"
+  execution_environment: >-
+    ChatGPT Work Mode image_gen direct tool. Each direction used an independent
+    direct invocation with only the same CC0 source image and its direction prompt.
+  isolation_verified: true
+  rerolls: 0
+  first_valid_output_retained: true
+
+baseline_dependency:
+  core_engine_version: v0.4
+  status: PASS
+  result_ref: eval/results.openai-imagegen.20260808-openai-imagegen-wm1.yaml
+  checksum_entries: 35
+
+source:
+  artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/sources/eiffel-cc0-960.jpg
+  title: Eiffel tower paris france.jpg
+  creator: TheDigitalArtist / Pixabay
+  license: CC0 1.0
+  source_url: https://commons.wikimedia.org/wiki/File:Eiffel_tower_paris_france.jpg
+
+review_evidence:
+  owner_only_report: https://editorial-zine-v05-gate.ericwc.chatgpt.site
+  report_type: static_snapshot
+  exact_output_policy: first_valid_pair_no_silent_reroll
+  local_artifact_hashes:
+    source_eiffel_cc0_jpg: 4e63e7af8536c3ec44f1c912c4ff9b36b902203e2ed88b61868640d999cebbeb
+    anchored_tactile_png: 8e52bc80472cf7bbf670a53ef3bfdbba97fd5c91e2c0913fee86c24eb35ebea0
+    anchored_clean_digital_png: ce33cf4dd85c2b69431d646929972ec4f7c37a9d8ff50e11d265e5ed0cbbb62d
+    comparison_board_png: c9b5bdd3cf60d7f457c52f905ef738960f6c973ad702c3506db8a3815b577f66
+    comparison_board_report_jpg: 02b3ab8cda471ffbd2b610925e1c756c5328c7b94ec17893268249a31e1e155f
+
+shared_scene_invariants:
+  primary_subject_identity: >-
+    Eiffel Tower identity and unmistakable lattice silhouette.
+  subject_position_relative_to_scene: >-
+    Tower centered on the image and aligned above the central avenue.
+  major_horizon_or_architectural_axis: >-
+    Strong centered vertical tower axis plus a low city-and-tree horizon.
+  dominant_gaze_or_motion_direction_when_present: >-
+    Central avenue recedes toward the tower base and under its arch.
+  important_scale_relationships: >-
+    Tower remains dominant above the low city, trees, and approach road.
+  factual_source_color_in_protected_regions: >-
+    Warm ochre tower, blue-gray sky, green ground, muted violet planting,
+    and the natural lower photographic region remain source-legible.
+
+visual_complexity_map:
+  highest: tower lattice detail, retained for landmark identity
+  medium: broad cloud strata, compressed into a few source-derived bands
+  dense_low: tree and city clutter, compressed into large horizon masses
+  directional: central road wedge, retained as a perspective vector
+
+semantic_minimum:
+  - centered Eiffel Tower silhouette
+  - base arch
+  - low city-and-tree horizon
+  - central road-perspective wedge
+  - broad horizontal cloud structure
+
+source_shape_candidates:
+  - cloud contour bands
+  - tower taper and vertical axis
+  - base arch
+  - tree-line silhouette
+  - central road wedge
+
+directions:
+  anchored_tactile:
+    artifact_ref: https://editorial-zine-v05-gate.ericwc.chatgpt.site
+    artifact_filename: anchored-tactile.png
+    artifact_sha256: 8e52bc80472cf7bbf670a53ef3bfdbba97fd5c91e2c0913fee86c24eb35ebea0
+    valid_execution: true
+    scores:
+      source_fidelity: 5
+      scene_invariant_preservation: 5
+      complexity_compression_quality: 5
+      source_shape_derivation: 5
+      photo_abstraction_integration: 5
+      boundary_logic: 4
+      material_specificity: 5
+      anti_template_behavior: 4
+      structural_color_integrity: 5
+    mean: 4.78
+    structural_color_used: true
+    blockers: []
+    notes:
+      - Tower identity, centered axis, horizon, base arch, and road recession remain intact.
+      - Cloud detail becomes broad fibrous paper bands derived from the source contours.
+      - Tree and planting detail becomes restrained green and violet horizon masses.
+      - No tape, Polaroid, sticker outline, fake drop shadow, or cream-paper house look appears.
+      - Repeated horizontal tears are the main residual house-style risk for maintainer review.
+
+  anchored_clean_digital:
+    artifact_ref: https://editorial-zine-v05-gate.ericwc.chatgpt.site
+    artifact_filename: anchored-clean-digital.png
+    artifact_sha256: ce33cf4dd85c2b69431d646929972ec4f7c37a9d8ff50e11d265e5ed0cbbb62d
+    valid_execution: true
+    scores:
+      source_fidelity: 4
+      scene_invariant_preservation: 5
+      complexity_compression_quality: 5
+      source_shape_derivation: 5
+      photo_abstraction_integration: 4
+      boundary_logic: 5
+      material_specificity: 5
+      anti_template_behavior: 5
+      structural_color_integrity: 4
+    mean: 4.67
+    structural_color_used: true
+    blockers: []
+    notes:
+      - The same tower, axis, horizon, arch, and road recession remain source-legible.
+      - Cloud strata become crisp vector ribbons and ground clutter becomes geometric masses.
+      - The screen-native result contains no paper, tear, tape, distress, or archival cue.
+      - The tower/photo-to-vector seam is more explicit than in the tactile direction but remains integrated.
+
+cross_output:
+  scores:
+    material_language_difference: 5
+    shared_operator_consistency: 5
+  mean: 5.0
+  blockers: []
+  notes:
+    - Physical fibrous collage and clean vector optics are materially distinct.
+    - Both translate the same source contours and preserve the same invariant stack.
+    - The difference is not a cosmetic texture swap.
+
+activation_scope_smoke:
+  prompt: Use this photograph to create an editorial poster.
+  expected_activation: false
+  generic_photo_request_auto_activated: false
+  status: PASS
+  notes:
+    - >-
+      The v0.5 routing rule treats generic photograph use as insufficient to
+      activate Anchored Abstraction without source-preserving abstraction intent.
+
+comparison_board_ref: https://editorial-zine-v05-gate.ericwc.chatgpt.site
+comparison_board_filename: comparison-board.png
+comparison_board_sha256: c9b5bdd3cf60d7f457c52f905ef738960f6c973ad702c3506db8a3815b577f66
+
+agent_review:
+  status: PASS
+  reviewer: OpenAI Codex
+  notes:
+    - Every applicable per-output score meets the minimum of 4.
+    - Both cross-output scores meet the minimum of 4.
+    - No targeted release blocker was observed.
+    - Maintainer visual judgment remains authoritative.
+
+maintainer_signoff:
+  status: approved
+  reviewer: Eric Weng
+  date: "2026-08-08"
+  notes:
+    - Eric explicitly approved the exact first-valid pair after reviewing the visual evidence.
+    - The tactile tear rhythm was accepted as source-specific for this gate.
+    - The clean photo/vector seam was accepted for stable release.
+    - No silent reroll or output substitution occurred.
+
+final_decision:
+  status: PASS
+  blockers: []
+  rationale: >-
+    The valid isolated run meets every numeric threshold, passes the activation
+    scope smoke, preserves the same source logic in two materially different
+    languages, triggers no targeted blocker, and received Eric's explicit visual
+    approval for the exact first-valid pair.
+  recommendation: >-
+    Use this result as the v0.5 delta evidence for stable 1.0.0 together with the
+    completed v0.4 baseline and the passing clean-install smoke.

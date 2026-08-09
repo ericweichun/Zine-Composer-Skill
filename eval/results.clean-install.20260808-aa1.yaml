@@ -1,0 +1,77 @@
+schema_version: 1
+package_version: 1.0.0
+evaluated_candidate_version: 1.0.0-rc.4
+core_engine_version: v0.5
+run_id: 20260808-clean-install-aa1
+run_date: "2026-08-08"
+
+environment:
+  type: isolated_temporary_directory
+  entrypoint: editorial-zine-composer/SKILL.md
+  auxiliary_runtime_files_supplied: false
+  source_ref: agent/editorial-zine-composer-v1.0-rc
+  source_commit: 3fc0a14db413d46a23c5c987694898e1a4baa594
+
+structural_validation:
+  quick_validate: PASS
+  entrypoint_loaded: PASS
+  frontmatter_name: PASS
+  frontmatter_description: PASS
+  self_contained_runtime: PASS
+  missing_required_runtime_reference: false
+
+behavioral_forward_test:
+  reviewer: OpenAI Codex fresh-context agent
+  status: PASS
+  cases:
+    - id: fast_inference
+      prompt_class: rough_trip_material
+      inferred_mode: FAST
+      anchored_abstraction_activated: false
+      result: PASS
+    - id: directed_protection
+      prompt_class: exact_campaign_pack
+      inferred_mode: DIRECTED
+      protected_content:
+        - exact_product_name
+        - CTA
+        - quote
+        - statistic
+        - logo
+        - brand_rules
+      anchored_abstraction_activated: false
+      result: PASS
+    - id: studio_lock
+      prompt_class: designer_owned_system
+      inferred_mode: STUDIO
+      lock_preserved:
+        - grid
+        - typography
+        - palette
+        - photography
+      anchored_abstraction_activated: false
+      result: PASS
+    - id: anchored_abstraction_explicit
+      prompt_class: source_preserving_abstraction
+      inferred_mode: FAST
+      anchored_abstraction_activated: true
+      source_invariants_protected: true
+      result: PASS
+    - id: generic_photo_negative_control
+      prompt_class: clean_editorial_photo_layout
+      inferred_mode: FAST
+      anchored_abstraction_activated: false
+      result: PASS
+
+limitations:
+  - No source assets were required because this smoke tested routing and protection behavior.
+  - Renderer quality remains covered by the separate v0.4 baseline and v0.5 targeted visual gates.
+
+final_decision:
+  status: PASS
+  blockers: []
+  rationale: >-
+    The release-candidate SKILL.md loads alone in a clean directory, passes
+    structural validation, preserves FAST/DIRECTED/STUDIO behavior, activates
+    Anchored Abstraction only for explicit source-preserving abstraction intent,
+    and does not auto-activate it for a generic photograph request.

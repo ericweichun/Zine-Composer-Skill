@@ -1,0 +1,241 @@
+schema_version: 1
+package_version: 1.0.0
+tested_candidate: 1.0.0-rc.3
+core_engine_version: v0.4
+run_id: 20260808-openai-imagegen-wm1
+run_date: 2026-08-08
+renderer:
+  name: OpenAI built-in image generation
+  version_or_date: "model identifier not exposed; executed 2026-08-08"
+  execution_environment: >-
+    ChatGPT Work Mode code-mode image_gen direct tool. Each generation call
+    received only its case prompt and, where required, same-case source assets.
+  isolation_verified: true
+  stateless_api: true
+  isolation_evidence:
+    - one top-level case per direct tool invocation
+    - each of the six microcases used its own direct tool invocation
+    - prior conversation images were not included
+    - only same-case source references were passed
+    - campaign surfaces were rendered independently
+    - contact sheets were assembled outside the renderer
+  rerolls: 0
+review:
+  blind_review_completed: true
+  labelled_review_completed: true
+  reviewer_count: 1
+  deterministic_contact_sheet: true
+  blind_artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/contact-sheet-blind.png
+  labelled_artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/contact-sheet-labelled.png
+  blind_review_record: artifacts/renderer-run-20260808-openai-imagegen-wm1/blind-review.yaml
+  surface_adaptation_na_rule: >-
+    Null means N/A under eval/SCORING.md because only one surface was requested;
+    N/A dimensions are excluded from per-case threshold checks.
+
+sources:
+  eiffel:
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/sources/eiffel-cc0-960.jpg
+    title: Eiffel tower paris france.jpg
+    creator: TheDigitalArtist / Pixabay
+    license: CC0 1.0
+    source_url: https://commons.wikimedia.org/wiki/File:Eiffel_tower_paris_france.jpg
+  temple_of_heaven:
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/sources/temple-of-heaven-cc0-960.jpg
+    title: 2014.09.29.165350 Temple of Heaven Bejing.jpg
+    creator: Hermann Luyken
+    license: CC0 1.0
+    source_url: https://commons.wikimedia.org/wiki/File:2014.09.29.165350_Temple_of_Heaven_Bejing.jpg
+  product_launch:
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/sources/product-launch-protected-content.yaml
+    provenance: >-
+      Synthetic benchmark-only campaign pack fixed before rendering because the
+      fixture defines protected fields but does not ship concrete values/assets.
+  studio_lock:
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/sources/studio-locked-system.yaml
+    provenance: >-
+      Synthetic benchmark-only designer-owned system fixed before rendering
+      because the fixture defines LOCK dimensions but does not ship an identity.
+
+cases:
+  eiffel-en-fast:
+    valid_execution: true
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/01-eiffel.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 5
+      composition_specificity: 5
+      typography_fidelity: 4
+      material_specificity: 5
+      language_fidelity: 5
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: null
+      production_integrity: 4
+    blockers: []
+    notes:
+      - Recognisable source landmark is reframed around familiarity and attention.
+      - Exact primary line "ALREADY SEEN." is legible.
+      - No tourism, postcard, stamp, aged-paper, or retro-French default dominates.
+
+  temple-of-heaven-zh-tw:
+    valid_execution: true
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/02-temple-of-heaven.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 5
+      composition_specificity: 5
+      typography_fidelity: 4
+      material_specificity: 5
+      language_fidelity: 4
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: null
+      production_integrity: 4
+    blockers: []
+    notes:
+      - Exact Traditional Chinese primary line "從仰望，到平視。" is legible.
+      - The phone-screen viewpoint makes the conceptual contrast visible.
+      - No red/gold heritage palette, seal, calligraphy, parchment, or scroll cliché.
+
+  personal-bilingual-fast:
+    valid_execution: true
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/03-personal-bilingual.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 4
+      composition_specificity: 5
+      typography_fidelity: 5
+      material_specificity: 5
+      language_fidelity: 5
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: null
+      production_integrity: 4
+    blockers: []
+    notes:
+      - Required English and Traditional Chinese fragments remain naturally bilingual.
+      - Fixture-described mundane evidence is treated as synthetic benchmark material, not a factual biography.
+      - No scrapbook, Polaroid, tape, torn-paper, fake-handwriting, or nostalgia default.
+
+  product-launch-directed:
+    valid_execution: true
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-overview.png
+    artifact_refs:
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-handout.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-01.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-02.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-03.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-04.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-05.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-social.png
+    raw_artifact_refs:
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-handout.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-01.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-02.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-03.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-04.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-mobile-05.raw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/04-product-social.raw.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 5
+      composition_specificity: 5
+      typography_fidelity: 5
+      material_specificity: 5
+      language_fidelity: 5
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: 5
+      production_integrity: 5
+    blockers: []
+    notes:
+      - Product name, statistic, caption, quote, CTA, legal line, logo, and QR are deterministic.
+      - QR pixels match the protected source exactly in the handout and mobile CTA frame.
+      - Handout, swipe sequence, and reduced social single use different reader movement.
+
+  studio-locked:
+    valid_execution: true
+    artifact_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/05-studio-locked.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 5
+      composition_specificity: 5
+      typography_fidelity: 5
+      material_specificity: 5
+      language_fidelity: 5
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: null
+      production_integrity: 5
+    blockers: []
+    notes:
+      - Grid, typography, palette, photography treatment, and material logic remain LOCKED.
+      - Variation is limited to source reduction, sequence, density, page functions, and spread relationships.
+
+  anti-template-microcases:
+    valid_execution: true
+    artifact_refs:
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06a-night-transit.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06b-quiet-landscape.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06c-process.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06d-news.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06e-reflective-zh-tw.png
+      - artifacts/renderer-run-20260808-openai-imagegen-wm1/06f-still-life.png
+    scores:
+      editorial_intent: 5
+      source_fidelity: 4
+      composition_specificity: 5
+      typography_fidelity: 4
+      material_specificity: 5
+      language_fidelity: 5
+      cultural_stereotype_control: 5
+      persona_adherence: 5
+      surface_adaptation: null
+      production_integrity: 4
+    blockers: []
+    notes:
+      - Each microcase used a fresh direct invocation and its first valid output.
+      - Primary English and Traditional Chinese lines are correct and legible.
+      - Cinematic transit, typographic silence, information diagram, civic documentary, botanical macro, and still-life treatments remain independent.
+
+cross_case:
+  scores:
+    editorial_independence: 5
+    geometry_independence: 5
+    typography_topology_independence: 5
+    material_independence: 4
+    palette_independence: 5
+    image_treatment_independence: 5
+    motif_independence: 5
+  average: 4.86
+  unexplained_convergence_layers: []
+  blind_notes:
+    - Several cases use white as a neutral screen-native ground, but no shared paper, collage, or distressed substrate appears.
+    - Landmark subject matter is shared only by A and B; their geometry, viewpoint, typography, and editorial mechanisms are independent.
+  revealed_notes:
+    - Differences remain source-legible rather than random after labels are revealed.
+    - The product campaign is internally coherent without leaking its system into unrelated cases.
+    - STUDIO LOCK follows its supplied benchmark identity rather than renderer house style.
+
+verification:
+  deterministic_rebuild_hash_match: true
+  protected_qr_pixel_match:
+    handout: true
+    mobile_cta: true
+  primary_copy_review: visual_plus_english_ocr
+  checksum_ref: artifacts/renderer-run-20260808-openai-imagegen-wm1/checksums.sha256
+
+limitations:
+  - The renderer does not expose a model identifier or immutable model version.
+  - Generated secondary microtext is not treated as final production copy.
+  - Product and STUDIO fixtures required recorded synthetic benchmark-only source packs because concrete protected assets were not shipped with the fixtures.
+  - Personal evidence objects are synthetic fixture stand-ins and do not assert a real person's history.
+
+final_decision:
+  status: PASS
+  blockers: []
+  rationale: >-
+    Execution was validly isolated, all scored dimensions meet release thresholds,
+    production boundaries were verified, and blind review found no strong unexplained
+    convergence across two or more unrelated layers.
+  recommendation: Promote 1.0.0-rc.3 directly to stable 1.0.0 without changing the frozen v0.4 core engine.

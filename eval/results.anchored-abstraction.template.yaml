@@ -1,0 +1,94 @@
+schema_version: 1
+package_version: 1.0.0-rc.4
+core_engine_version: v0.5
+capability: anchored_abstraction
+run_id: null
+run_date: null
+
+renderer:
+  name: null
+  version_or_date: null
+  execution_environment: null
+  isolation_verified: false
+  rerolls: 0
+
+source:
+  artifact_ref: null
+  title: null
+  creator: null
+  license: null
+  source_url: null
+
+shared_scene_invariants:
+  primary_subject_identity: null
+  subject_position_relative_to_scene: null
+  major_horizon_or_architectural_axis: null
+  dominant_gaze_or_motion_direction_when_present: null
+  important_scale_relationships: null
+  factual_source_color_in_protected_regions: null
+
+directions:
+  anchored_tactile:
+    artifact_ref: null
+    valid_execution: false
+    scores:
+      source_fidelity: null
+      scene_invariant_preservation: null
+      complexity_compression_quality: null
+      source_shape_derivation: null
+      photo_abstraction_integration: null
+      boundary_logic: null
+      material_specificity: null
+      anti_template_behavior: null
+      structural_color_integrity: null
+    structural_color_used: null
+    blockers: []
+    notes: []
+
+  anchored_clean_digital:
+    artifact_ref: null
+    valid_execution: false
+    scores:
+      source_fidelity: null
+      scene_invariant_preservation: null
+      complexity_compression_quality: null
+      source_shape_derivation: null
+      photo_abstraction_integration: null
+      boundary_logic: null
+      material_specificity: null
+      anti_template_behavior: null
+      structural_color_integrity: null
+    structural_color_used: null
+    blockers: []
+    notes: []
+
+cross_output:
+  scores:
+    material_language_difference: null
+    shared_operator_consistency: null
+  blockers: []
+  notes: []
+
+activation_scope_smoke:
+  generic_photo_request_auto_activated: null
+  status: PENDING
+  notes: []
+
+comparison_board_ref: null
+
+agent_review:
+  status: PENDING
+  reviewer: null
+  notes: []
+
+maintainer_signoff:
+  status: pending
+  reviewer: Eric Weng
+  date: null
+  notes: []
+
+final_decision:
+  status: PENDING
+  blockers: []
+  rationale: null
+  recommendation: null

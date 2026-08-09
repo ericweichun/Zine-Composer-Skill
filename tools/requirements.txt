@@ -1,0 +1,3 @@
+# Only the artifact-composition scripts need third-party packages.
+# validate_release.py is stdlib-only and runs without installing anything.
+Pillow>=10.0

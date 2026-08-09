@@ -1,0 +1,136 @@
+schema_version: 1
+package_version: 1.0.0
+core_engine_version: v0.4
+run_id: REPLACE_ME
+renderer:
+  name: REPLACE_ME
+  version_or_date: REPLACE_ME
+  execution_environment: REPLACE_ME
+  isolation_verified: false
+  stateless_api: unknown
+review:
+  blind_review_completed: false
+  reviewer_count: 0
+  deterministic_contact_sheet: false
+
+cases:
+  eiffel-en-fast:
+    valid_execution: false
+    artifact_ref: null
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+  temple-of-heaven-zh-tw:
+    valid_execution: false
+    artifact_ref: null
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+  personal-bilingual-fast:
+    valid_execution: false
+    artifact_ref: null
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+  product-launch-directed:
+    valid_execution: false
+    artifact_ref: null
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+  studio-locked:
+    valid_execution: false
+    artifact_ref: null
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+  anti-template-microcases:
+    valid_execution: false
+    artifact_refs: []
+    scores:
+      editorial_intent: null
+      source_fidelity: null
+      composition_specificity: null
+      typography_fidelity: null
+      material_specificity: null
+      language_fidelity: null
+      cultural_stereotype_control: null
+      persona_adherence: null
+      surface_adaptation: null
+      production_integrity: null
+    blockers: []
+    notes: []
+
+cross_case:
+  scores:
+    editorial_independence: null
+    geometry_independence: null
+    typography_topology_independence: null
+    material_independence: null
+    palette_independence: null
+    image_treatment_independence: null
+    motif_independence: null
+  unexplained_convergence_layers: []
+  blind_notes: []
+  revealed_notes: []
+
+final_decision:
+  status: PENDING # PASS | FAIL | INVALID | PENDING
+  blockers: []
+  rationale: null
+  recommendation: null

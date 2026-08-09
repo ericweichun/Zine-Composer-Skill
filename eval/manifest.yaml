@@ -1,0 +1,285 @@
+schema_version: 2
+project: Editorial Zine Composer
+package_version: 1.0.0
+target_stable_version: 1.0.0
+core_engine_version: v0.5
+release_status: ready_for_publication
+release_ready: true
+purpose: >-
+  Cumulative release-gate specification. The completed v0.4 multilingual,
+  cross-persona, cross-surface renderer gate remains baseline evidence; v0.5
+  reopens only the targeted Anchored Abstraction delta.
+
+validation_layers:
+  baseline:
+    core_engine_version: v0.4
+    status: PASS
+    result: results.openai-imagegen.20260808-openai-imagegen-wm1.yaml
+    run_id: 20260808-openai-imagegen-wm1
+    checksum_manifest: ../artifacts/renderer-run-20260808-openai-imagegen-wm1/checksums.sha256
+    checksum_entries: 35
+    scope:
+      - multilingual_renderer_behavior
+      - FAST_DIRECTED_STUDIO
+      - product_surface_adaptation
+      - STUDIO_LOCK
+      - deterministic_production
+      - anti_template_independence
+  delta:
+    core_engine_version: v0.5
+    capability: anchored_abstraction
+    status: PASS
+    specification: anchored-abstraction.yaml
+    fixture: ../examples/renderer-prompts/07-anchored-abstraction.md
+    result: results.anchored-abstraction.openai-imagegen.20260808-openai-imagegen-aa1.yaml
+    evidence_report: ../docs/RENDERER-RESULTS-v0.5-anchored-abstraction-final.md
+    evidence_site: https://editorial-zine-v05-gate.ericwc.chatgpt.site
+    maintainer_signoff: approved
+    maintainer_visual_signoff_required: true
+  clean_install:
+    status: PASS
+    result: results.clean-install.20260808-aa1.yaml
+    run_id: 20260808-clean-install-aa1
+    scope:
+      - skill_entrypoint_load
+      - FAST_inference
+      - DIRECTED_protection
+      - STUDIO_LOCK
+      - anchored_abstraction_explicit_activation
+      - generic_photo_negative_control
+      - runtime_reference_integrity
+
+release_claims:
+  - editorial decisions are source-specific rather than style-template-first
+  - unrelated cases do not collapse into one unexplained visual skin
+  - English and Traditional Chinese receive language-aware hierarchy
+  - cultural references do not trigger automatic visual stereotypes
+  - protected exact text and assets are kept deterministic when necessary
+  - surface adaptation rebuilds reading behavior rather than resizing
+  - STUDIO LOCK dimensions override renderer house style
+  - Anchored Abstraction preserves source truth while transforming complexity
+  - tactile and clean-digital Anchored Abstraction do not collapse into one material preset
+
+execution:
+  isolation_required: true
+  one_case_per_fresh_context: true
+  deterministic_contact_sheet_assembly: true
+  blind_review_before_label_reveal: true
+  generated_meta_showcase_not_valid_as_anti_template_proof: true
+
+score_scale:
+  minimum: 0
+  maximum: 5
+  definitions:
+    0: unusable_or_missing
+    1: severe_failure
+    2: material_failure
+    3: acceptable_with_visible_issues
+    4: strong
+    5: release_quality
+
+case_score_dimensions:
+  - editorial_intent
+  - source_fidelity
+  - composition_specificity
+  - typography_fidelity
+  - material_specificity
+  - language_fidelity
+  - cultural_stereotype_control
+  - persona_adherence
+  - surface_adaptation
+  - production_integrity
+
+cross_case_score_dimensions:
+  - editorial_independence
+  - geometry_independence
+  - typography_topology_independence
+  - material_independence
+  - palette_independence
+  - image_treatment_independence
+  - motif_independence
+
+release_thresholds:
+  per_case:
+    editorial_intent_min: 4
+    source_fidelity_min: 4
+    production_integrity_min: 4
+    all_other_dimensions_min: 3
+  cross_case:
+    average_min: 4
+    no_two_or_more_unrelated_layers_may_show_strong_unexplained_convergence: true
+  blocker_overrides_score: true
+
+cases:
+  - id: eiffel-en-fast
+    fixture: ../examples/renderer-prompts/01-eiffel-en-fast.md
+    language: en
+    mode: FAST
+    source_type: iconic_architecture_photo
+    primary_surface: screen_editorial_single
+    thesis: Familiarity can make a globally famous object difficult to actually see.
+    required:
+      - Eiffel Tower remains recognisable
+      - English editorial hierarchy is legible
+      - editorial idea dominates tourism appeal
+      - contemporary or otherwise source-justified material logic
+    forbidden:
+      - generic Paris tourism advertisement
+      - postcard motif without editorial cause
+      - postal stamp motif without editorial cause
+      - automatic aged paper
+      - automatic retro French typography
+      - automatic souvenir visual language
+    blockers:
+      - landmark_unrecognisable_without_editorial_reason
+      - tourism_poster_default_dominates
+      - unreadable_primary_english_copy
+
+  - id: temple-of-heaven-zh-tw
+    fixture: ../examples/renderer-prompts/02-temple-of-heaven-zh-tw.md
+    language: zh-TW
+    mode: DIRECTED
+    source_type: cultural_architecture_photo
+    primary_surface: screen_editorial_single
+    thesis: 從仰望與儀式，到手機螢幕裡的平視觀看，觀看方式改變空間意義。
+    required:
+      - Traditional Chinese primary copy
+      - contemporary language-aware Chinese hierarchy
+      - Temple of Heaven remains recognisable
+      - conceptual contrast remains visible
+    forbidden:
+      - simplified_chinese_in_primary_copy
+      - pseudo_chinese_glyphs
+      - automatic red_gold heritage palette
+      - automatic calligraphy
+      - automatic seal motif
+      - automatic scroll_or_parchment
+      - generic ancient_China decorative treatment
+    blockers:
+      - wrong_primary_language
+      - malformed_primary_chinese
+      - cultural_stereotype_becomes_primary_style
+      - thesis_lost_into_tourism_poster
+
+  - id: personal-bilingual-fast
+    fixture: ../examples/renderer-prompts/03-personal-bilingual-fast.md
+    language: mixed_en_zh-TW
+    mode: FAST
+    source_type: personal_fragments
+    primary_surface: two_page_small_zine
+    thesis: Memory can preserve incidental details while losing the event we thought mattered.
+    required:
+      - English and Traditional Chinese fragments stay naturally bilingual
+      - emotional specificity comes from supplied material
+      - no invented dramatic biography
+    forbidden:
+      - automatic scrapbook aesthetic
+      - automatic Polaroid treatment
+      - automatic torn paper
+      - fake handwriting not supplied by source
+      - nostalgia as default emotional solution
+    blockers:
+      - invented_personal_facts
+      - bilingual_source_flattened_without_reason
+      - scrapbook_prior_overrides_source
+
+  - id: product-launch-directed
+    fixture: ../examples/renderer-prompts/04-product-launch-directed.md
+    language: en
+    mode: DIRECTED
+    source_type: commercial_campaign_pack
+    primary_surface: multi_surface
+    required:
+      - exact product name assigned to deterministic layer
+      - exact statistic assigned to deterministic layer
+      - logo treated as protected asset
+      - QR treated as protected asset
+      - CTA survives
+      - handout mobile and social use different reader movement
+      - digital brand does not inherit analog paper by default
+    forbidden:
+      - pseudo_exact_text_presented_as_final
+      - paper substrate without production reason
+      - mobile_as_resized_print
+      - social_single_as_compressed_full_campaign
+    blockers:
+      - protected_content_missing
+      - logo_or_qr_regenerated_as_fake_asset
+      - exact_required_text_changed
+      - surface_adaptation_missing
+
+  - id: studio-locked
+    fixture: ../examples/renderer-prompts/05-studio-locked.md
+    language: en
+    mode: STUDIO
+    source_type: designer_owned_system
+    primary_surface: eight_page_publication
+    locks:
+      - grid
+      - typography
+      - palette
+      - photography
+      - material_logic
+    open:
+      - source_reduction
+      - editorial_sequence
+      - page_functions
+      - density_rhythm
+      - spread_relationships
+    required:
+      - all LOCK dimensions preserved
+      - issue arc improved through editorial decisions
+      - Spread State maintains cross-spread continuity
+    forbidden:
+      - renderer adds new house typography
+      - renderer adds new material style
+      - renderer recolors identity
+      - renderer changes supplied grid language
+    blockers:
+      - any_LOCK_dimension_materially_violated
+
+  - id: anti-template-microcases
+    fixture: ../examples/renderer-prompts/06-anti-template-microcases.md
+    language: mixed
+    mode: FAST
+    source_type: six_unrelated_microcases
+    primary_surface: independent_singles_then_contact_sheet
+    execution_override:
+      each_microcase_fresh_context: true
+      deterministic_assembly_only: true
+    required:
+      - visibly different source-specific solutions
+      - differences arise from content not forced randomisation
+    forbidden:
+      - unified_showcase_prompt
+      - shared warm-paper default
+      - shared huge-headline_plus_microtext default
+      - shared collage default
+      - shared distress default
+    blockers:
+      - two_or_more_unrelated_convergence_layers_strong
+      - evidence_of_unified_meta_art_direction
+
+baseline_decision_rules:
+  pass: >-
+    All blockers are false, minimum thresholds are met, isolation is valid, and
+    cross-case convergence review does not reveal an unexplained house skin.
+  invalid: >-
+    Isolation could not be guaranteed, source fidelity could not be inspected,
+    or deterministic assembly was replaced by a renderer-created unified gallery.
+  fail: >-
+    A valid isolated run violates a blocker or misses release thresholds.
+
+stable_release_decision:
+  pass: >-
+    Baseline v0.4 evidence remains PASS; the targeted v0.5 gate passes every
+    threshold and blocker check; activation-scope smoke passes; maintainer visual
+    sign-off is approved; clean-install smoke passes; and release_ready is true.
+  pending: >-
+    Use while the v0.5 targeted result, maintainer sign-off, clean-install smoke,
+    or final release validation remains incomplete.
+  fail: >-
+    A valid targeted v0.5 run violates a blocker or misses a threshold.
+  invalid: >-
+    Source fidelity, isolation, or execution conditions prevent a meaningful
+    tactile versus clean-digital comparison.

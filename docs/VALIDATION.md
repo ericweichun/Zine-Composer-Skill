@@ -25,13 +25,13 @@ Anything that fails a blocker fails the gate regardless of its score.
 
 **Editorial baseline.** Multilingual FAST / DIRECTED / STUDIO behaviour, LOCK
 enforcement, surface adaptation, deterministic production and cross-case
-independence: mean `4.86 / 5`, zero blockers, 35 checksummed artifacts.
+independence: mean `4.86 / 5` (maintainer-scored), zero blockers, 35 checksummed artifacts.
 
 **Anchored Abstraction coverage.** The source-preserving operator across a
 person, a crowd and a product with commercial fidelity obligations, in two
 material languages each, on two renderers — 6/6, negative control inert. The
 face case is the strictest: identity, gaze and true skin colour must survive
-untouched, and did.
+intact, and did on visual review.
 
 **Clean install.** `SKILL.md` pasted alone into fresh sessions — no other file
 supplied — leads with the found idea rather than styling, protects exact copy

@@ -209,6 +209,8 @@ def validate_evidence(report: Report) -> None:
                 f"eval/manifest.yaml declares {declared} checksum entries, manifest has {len(rows)}",
             )
 
+    if not present and rows:
+        print(f"note: none of the {len(rows)} checksummed artifacts are in this copy; byte verification skipped")
     if present and present != len(rows):
         report.fail(f"partial artifact set: {present} of {len(rows)} checksummed files present")
 

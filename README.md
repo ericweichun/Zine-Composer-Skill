@@ -2,7 +2,7 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
-> **Turn your photos into editorial zines with a real idea, while the photo itself stays untouched.**
+> **Turn your photos into editorial zines with a real idea, while the subject of your photo stays true to the original.**
 
 What it is: an AI design skill that reads your material the way an editor would. It finds the idea first, then designs around it: zine pages, whole issues, posters, campaign carousels. The subject of your photo is never redrawn. Everything around it is.
 
@@ -16,13 +16,13 @@ Use it in 30 seconds:
   <img src="docs/images/showcase/seam-steam.jpg" width="66%" alt="A photographic bowl of beef noodle soup on a steel counter. The torn edge of the paper follows the real steam rising from the bowl, and everything the steam touches dissolves into a layered paper-relief night market: paper lamps that glow, a black-paper diner, one red paper stool. One small line reads 熱氣不是裝飾，是今天的收據。">
 </p>
 
-The bowl, the broth, the steel counter: photograph, untouched. Then follow the steam. The torn edge of the paper traces its actual contour, and everything it touches turns into layered paper. **The tear follows what flows in the scene: steam, smoke, light, water.** The line at the bottom reads 熱氣不是裝飾，是今天的收據。 *The steam isn't decoration. It's the day's receipt.*
+The bowl, the broth, the steel counter: photograph, kept as shot. Then follow the steam. The torn edge of the paper traces its actual contour, and everything it touches turns into layered paper. **The tear follows what flows in the scene: steam, smoke, light, water.** The line at the bottom reads 熱氣不是裝飾，是今天的收據。 *The steam isn't decoration. It's the day's receipt.*
 
 <p align="center">
   <img src="docs/images/showcase/noodles-2up.jpg" width="100%" alt="Left: the original phone photo of a bowl of beef noodles at a night market. Right: the finished page, where the tear follows the steam.">
 </p>
 
-Most image models redraw your photo. This one keeps it. And it doesn't stop at single pictures: the page above is page 01 of a five-page zine the workflow built from one night's photos. The whole book is below.
+Most image prompts restyle the whole photo. This one asks the renderer to keep the subject as it is and transforms only what surrounds it. And it doesn't stop at single pictures: the page above is page 01 of a five-page zine the workflow built from one night's photos. The whole book is below.
 
 ---
 
@@ -144,7 +144,7 @@ The system never breaks across the three spreads. What changes is what a magazin
 
 ## Not a filter
 
-A different source, same law. One photograph of a flower seller, two runs, two materials: layered paper once, flat colour and vector foliage the second time. She is untouched in both.
+A different source, same law. One photograph of a flower seller, two runs, two materials: layered paper once, flat colour and vector foliage the second time. She stays true to the source in both.
 
 <p align="center">
   <img src="docs/images/showcase/aa-person-3up.jpg" width="100%" alt="The same photograph three times: the source, a version rebuilt in layered paper, and a version rebuilt in flat vector shapes.">
@@ -184,6 +184,8 @@ That's also why it works with no image generator at all. Given no renderer, you 
 - The suite includes a negative control: a brief where the transformation must stay switched off. It stayed off.
 
 That record covers version `1.0.0`, the one published here.
+
+A note on fidelity: this is a prompt, not a compositing tool. A generative renderer still redraws the image, and fidelity was judged by visual review. Scores were assigned by the maintainer, not an independent panel.
 
 [Full validation record →](docs/VALIDATION.md)
 

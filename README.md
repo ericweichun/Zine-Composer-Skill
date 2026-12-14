@@ -4,7 +4,7 @@
 
 > **Turn your photos into editorial zines with a real idea, while the subject of your photo stays true to the original.**
 
-What it is: an AI design skill that reads your material the way an editor would. It finds the idea first, then designs around it: zine pages, whole issues, posters, campaign carousels. The subject of your photo is never redrawn. Everything around it is.
+What it is: an AI design skill that reads your material the way an editor would. It finds the idea first, then designs around it: zine pages, whole issues, posters, campaign carousels. It asks the renderer to keep the subject of your photo true to the original and transforms everything around it.
 
 Use it in 30 seconds:
 

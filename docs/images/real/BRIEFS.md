@@ -4,7 +4,8 @@ These briefs were written by following [`SKILL.md`](../../../SKILL.md) in FAST
 mode over eight phone photographs taken by Eric Weng. The editor's reading and
 thesis come first; the renderer requests come last and are meant to be pasted
 verbatim, one per fresh session, with only the named source photo attached.
-First valid output is kept. Nothing here has been rendered yet.
+First valid output is kept. The renders, with each request verbatim and the
+corrections made after rendering, are in [`v2/RECORD.md`](v2/RECORD.md).
 
 Sources (all Eric's own photos; originals are not published):
 

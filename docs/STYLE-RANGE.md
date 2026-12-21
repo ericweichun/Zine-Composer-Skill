@@ -5,6 +5,10 @@ the artifacts that prove it and a note on when it earns its place. None of them
 is a default: §28 of the skill forbids any of these from firing without a
 reason.
 
+Most proof images below were made from generated source images, not camera
+photos; see [earlier examples](EARLIER-EXAMPLES.md). Pages from real phone
+photos are on the [front page](../README.md).
+
 | # | Language | What it looks like | Proof in this repo | When it earns its place |
 |---|---|---|---|---|
 | 1 | **Torn-paper / layered collage** 撕紙拼貼 | The subject stays photographic; the world around it is rebuilt as layered stock with fibrous torn edges, cut to follow real shapes | The steam-seam bowl (`seam-steam.jpg`), the smoke-seam temple (`seam-smoke.jpg`), the light-torn concert (`seam-light.jpg`), the flower-seller's market (`aa-person-tactile.jpg`), the torn-cloud Eiffel (`images/anchored-abstraction/tactile-first-valid.jpg`). The rule that separates language from decoration: the tear traces something real — steam, smoke, a beam, a waterline. The five-page issue 《流過今夜》 (`flow-issue-book.jpg`) is this language carried across a whole book | When the material carries memory or hand-madeness — gifts, keepsakes, personal subjects |

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- Front page rebuilt around Eric Weng's own phone photos: the five-page issue
+  仰角／俯角 and two Anchored Abstraction pages, first valid renders, with every
+  request and post-render correction in docs/images/real/v2/RECORD.md.
+- tools/pixel_true.py: put the photo's own pixels back into a render and prove
+  it; checked in CI. See docs/PIXEL-TRUE.md.
+- One-command install for Claude Code (.claude-plugin/).
+- SKILL.md §32 Voice: how page text is written and checked.
+- Earlier examples moved to docs/EARLIER-EXAMPLES.md and labelled as made from
+  generated source images.
+
 ## 1.0.0
 
 First stable release.

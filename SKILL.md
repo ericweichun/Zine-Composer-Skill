@@ -860,25 +860,23 @@ The words on a page are part of the evidence. A line that could sit on any night
 - **Do not overdo it**: "not X but Y" at most once per issue; no dash chains; no rhyming slogans; no absolute claims.
 - For material from a Chinese-speaking setting, write the primary line in zh-TW; bilingual is fine.
 
-| Flat | Rewritten | Why |
-|---|---|---|
-| The table holds the evening | 聖誕樹在瓶子裡，雪下在豬排上。 | two things in the photo; the cheese renamed once |
-| the day loosens its edge | 月亮跟著車子，走完了一整條街。 | moon, car, street are all in the frame; one verb |
-| ordinary places hold a night's light | 米其林的牌子，夾在兩台電風扇中間。 | deadpan fact; the contradiction does the work |
-
-The rewrite above is correct but still written. The editor's final lines for the same photos sound spoken. Rhythm rules:
+Rhythm:
 
 - **No comma between subject and verb.** Break where a speaker breathes, not where grammar allows.
-- **Vary sentence shapes** across an issue: a long arc, a list of beats, a plain clause, a reversal.
-- **Spoken words over written ones** (倒是、還是、好像也沒有說, not 抵達、留存).
+- **Vary sentence shapes** across an issue: one long line that runs without a stop, a run of short parallel beats, a plain clause, a reversal.
+- **Join short sentences** with spoken links (還是、倒是、也、好像) instead of two full stops.
+- **Spoken words over written ones** outside formal registers (兩千塊、倒是、老樣子, not 一只、一張、元). Keep a speaker's filler when it carries the tone (好像也沒有說很遠).
+- **Cut words that only explain**: 尖塔朝上，傘也朝上。 not 尖塔朝上，大家的傘也朝上。
 
-| Written | Spoken (final) |
-|---|---|
-| 廣州塔六百多公尺，我站在最下面一階。 | 廣州塔六百多公尺，從最下面那一階看上去，好像也沒有說很遠 |
-| 月亮跟著車子，走完了一整條街。 | 開了一整條街，月亮一直跟在身旁 |
-| 米其林的牌子，夾在兩台電風扇中間。 | 拿到米其林了，電風扇還是老樣子那兩台 |
-| 抬頭看的都還在那裡。這一盤，吃完了。 | 抬頭看的那些都還在，這一盤倒是吃完了 |
-| 船開過去，水才分成兩半。 | 船一開，水一讓，江水分出一條路 |
+| Flat or stiff | Final | Why |
+|---|---|---|
+| The table holds the evening | 抬頭看的那些都還在，這一盤倒是吃完了 | the plate is in the frame; answers the cover |
+| the day loosens its edge | 開了一整條街，月亮一直跟在身旁 | street and moon are both in the frame |
+| ordinary places hold a night's light | 拿到米其林了，電風扇還是老樣子那兩台 | the contradiction speaks for itself |
+| 米其林的牌子，夾在兩台電風扇中間。 | (same final as above) | the comma after the subject made it read like a telegram |
+| 竹籃一只，兩千元一張。洗完，帶回去花。 | 兩千塊放進竹籃洗一下，洗完還是要拿回去花 | spoken words; one long line that keeps moving |
+| 廣州塔六百多公尺，我站在最下面一階。 | 廣州塔六百多公尺，從最下面那一階看上去，好像也沒有說很遠 | the filler 說 is how a person says it |
+| 船開過去，水才分成兩半。 | 船一開，水一讓，江水分出一條路 | parallel short beats |
 
 Before delivery, check every line:
 

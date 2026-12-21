@@ -48,7 +48,15 @@ unprompted, and respects LOCK dimension by dimension.
 ## Honest limits
 
 - Scoring was performed by the maintainer, not an independent panel.
-- The coverage sources are generated photorealistic images, chosen so that no
-  identifiable person's likeness was altered; raw camera complexity is less
-  tested.
+- The 1.0.0 coverage and showcase sources (the person, crowd and product
+  cases, and the noodle, dog, temple and concert pages) are generated
+  photorealistic images, not camera photos. They were chosen so that no real
+  person's likeness was altered, but they are cleaner than a phone photo.
+  Since December 2026 the front page uses Eric Weng's own phone photos instead
+  (eight sources, seven pages, all first-valid; see
+  [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md)). Those pages were
+  reviewed by eye, not scored against this gate.
+- Visual review is not pixel identity. The renderer redraws the subject even
+  when asked to keep it; [`PIXEL-TRUE.md`](PIXEL-TRUE.md) measures that and
+  puts the photo's pixels back where it matters.
 - Two renderers have been tested. Behaviour on others is unknown.

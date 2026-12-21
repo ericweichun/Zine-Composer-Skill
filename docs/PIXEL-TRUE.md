@@ -2,7 +2,7 @@
 
 The skill asks the renderer to keep the photographed subject and transform only
 the rest. Renderers mostly do, by eye. They still redraw every pixel. On the
-thermos page published in this repository in August 2026 (from Eric's own photo), 258,998 of the
+thermos page published in this repository in August 2026 (from the author's own photo), 258,998 of the
 260,744 pixels inside the subject differ from the source photo (mean difference
 7 levels out of 255, worst 118). Nobody would notice by looking. It is still
 not the photo.
@@ -14,14 +14,14 @@ protected region is byte-identical to the source.
 
 ## On a real page
 
-The closing page of 《仰角／俯角》 was rendered from Eric's photo of a cutlet.
+The closing page of 《仰角／俯角》 was rendered from the author's photo of a cutlet.
 The renderer was asked to keep the cutlet photographic and true; it redrew it.
 
 ![Render, heatmap, composited page, heatmap](images/pixel-true/05-cutlet-board.jpg)
 
 | | |
 |---|---|
-| Source | Eric's photo, scaled to 750×1000 (SHA-256 `985b292a2751…` for that scaled PNG) |
+| Source | The author's photo, scaled to 750×1000 (SHA-256 `985b292a2751…` for that scaled PNG) |
 | Mask | GrabCut from the box `345,555,404,330`, holes filled |
 | Alignment | `features`: 551 RANSAC inliers, scale 1.473 (render pixels per photo pixel), rotation 0.18° |
 | Render vs photo | 82,873 of 82,874 protected pixels differ (mean 44, worst 239) |

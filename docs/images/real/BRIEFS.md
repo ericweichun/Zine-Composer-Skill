@@ -1,4 +1,4 @@
-# Render briefs from Eric's own photos
+# Render briefs from the author's own photos
 
 These briefs were written by following [`SKILL.md`](../../../SKILL.md) in FAST
 mode over eight phone photographs taken by Eric Weng. The editor's reading and
@@ -7,7 +7,7 @@ verbatim, one per fresh session, with only the named source photo attached.
 First valid output is kept. The renders, with each request verbatim and the
 corrections made after rendering, are in [`v2/RECORD.md`](v2/RECORD.md).
 
-Sources (all Eric's own photos; originals are not published):
+Sources (all the author's own photos; originals are not published):
 
 | Key | File | What it shows |
 |---|---|---|
@@ -94,7 +94,7 @@ Issue DNA.
   tear, anywhere in the issue; paper is spent once, on the river page.
 - **Density wave:** 01 open → 02 medium → 03 dense → 04 quiet → 05 quiet.
 
-The page lines are Eric's final wording, edited from drafts written to
+The page lines are the author's final wording, edited from drafts written to
 SKILL.md §32 (Voice). Each names something visible in its own photo (a tower
 of 600-odd metres, a moon over a street, two fans beside a plaque, a note in a
 basket, a finished plate), and each reads the way a person would say it. The

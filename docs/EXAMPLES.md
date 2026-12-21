@@ -12,8 +12,8 @@ The requests for the real-photo pages now on the front page are recorded next
 to each picture in [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md), and
 the editor's reading behind them is in [`images/real/BRIEFS.md`](images/real/BRIEFS.md).
 
-The requests below made the [earlier examples](EARLIER-EXAMPLES.md), whose
-sources are generated images, not camera photos. Each was made by loading
+The requests below made the [earlier examples](EARLIER-EXAMPLES.md), most of
+them from Eric Weng's own phone photos (the page lists the exceptions). Each was made by loading
 [`SKILL.md`](../SKILL.md) into a fresh session and asking in plain language.
 These are the actual requests, verbatim.
 
@@ -79,7 +79,10 @@ closed the book with 流過之後，留下的，是我們真的在這裡。
 > and a closing page. Keep the photographs real where they matter and be playful
 > with everything else.
 
-**The flower seller, both materials** (the Anchored Abstraction pair):
+**Both materials from one photo** (the Anchored Abstraction pair). These
+words were used on a flower-seller portrait that turned out to be a
+third-party web image; those renders are withdrawn. The request still works on
+any photo:
 
 > Keep the photograph real and recognisable, and transform the busy parts around
 > it. I want the tactile direction — it should read as something physically made.
@@ -98,7 +101,8 @@ cue anywhere.*
 > photography, honest type, no gloss. One idea per frame, designed for swipe:
 > arrival, the pot, the hands, the regulars, the invitation.
 
-**The locked-system issue** (STUDIO — the designer's constraints ARE the request):
+**The locked-system issue** (STUDIO — the designer's constraints ARE the request;
+the rendered spreads are withdrawn because they reused the third-party portrait):
 
 > My design system is LOCKED and must survive exactly: a 12-column grid; one
 > neutral grotesk family only; a palette of black, warm white and one signal

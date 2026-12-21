@@ -51,21 +51,18 @@ SINGLES = []
 # From the source-coverage run. Same treatment, different run directory.
 COVERAGE_RUN = ROOT / "artifacts" / "renderer-run-20260809-codex-imagegen-aa-coverage"
 COVERAGE = [
-    ("sources/person.png", "aa-person-source"),
     ("sources/product.png", "aa-product-source"),
     ("product-tactile.png", "aa-product-transformed"),
 ]
 
-# The passing re-gate. Both material languages from the same source.
+# The re-gate pair was built from the withdrawn person source (see below).
 REGATE_RUN = ROOT / "artifacts" / "renderer-run-20260809-codex-imagegen-aa-regate"
-REGATE = [
-    ("person-tactile.png", "aa-person-tactile"),
-    ("person-clean.png", "aa-person-clean"),
-]
+REGATE = []
 
-# Hard cases from the coverage gate, shown in the grid alongside the FAST work.
-# The new STUDIO demonstration: a locked system that is still a zine.
-GRID_EXTRA = [("studio/studio-spread-2.png", "A locked system, still a zine")]
+# The coverage "person" source and the STUDIO spreads that reused it were a
+# third-party web image with no licence and a real face. Withdrawn: never
+# publish anything built from sources/person.png or studio/*.png.
+GRID_EXTRA = []
 
 # Editorial pages built from ordinary subjects. These replaced a batch of
 # subject-plus-material-swap posters that were retired for being formulaic:

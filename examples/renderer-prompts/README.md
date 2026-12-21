@@ -21,7 +21,7 @@ For the anti-template micro-set, create six additional fresh sessions from `06-a
 Anchored Abstraction has its own fixtures:
 
 - `07-anchored-abstraction.md` — two material directions from one source. Passed for `1.0.0`.
-- `08-anchored-abstraction-source-coverage.md` — the same operator across a person, a crowd, and a product carrying fidelity obligations. **PASS**, both directions, negative control inert — see `docs/VALIDATION.md`.
+- `08-anchored-abstraction-source-coverage.md` — the same operator across a person, a crowd, and a product carrying fidelity obligations. **PASS**, both directions, negative control inert. The person case is withdrawn from publication (third-party source) — see `docs/VALIDATION.md`.
 
 After all artifacts exist, assemble them outside the generative renderer. Never ask the renderer to build the comparison sheet: it would then know the outputs are being compared, which is the one thing the isolation rules exist to prevent.
 

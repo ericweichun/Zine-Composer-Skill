@@ -9,8 +9,9 @@
   it; checked in CI. See docs/PIXEL-TRUE.md.
 - One-command install for Claude Code (.claude-plugin/).
 - SKILL.md §32 Voice: how page text is written and checked.
-- Earlier examples moved to docs/EARLIER-EXAMPLES.md and labelled as made from
-  generated source images.
+- Earlier examples moved to docs/EARLIER-EXAMPLES.md with each source's
+  provenance stated. A flower-seller portrait that was a third-party web image
+  (no licence, a real face) is withdrawn, with every image made from it.
 
 ## 1.0.0
 
@@ -25,4 +26,4 @@ First stable release.
   smoke, light, water — carries the material change.
 - Validated per docs/VALIDATION.md: first-valid protocol, isolated sessions,
   coverage across a person, a crowd and a product in two material languages on
-  two renderers, with a negative control.
+  two renderers (the person case was later withdrawn; see docs/VALIDATION.md), with a negative control.

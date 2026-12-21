@@ -8,9 +8,14 @@ produces all of it.
 
 # The requests behind the pictures
 
-Every image on the front page was made by loading [`SKILL.md`](../SKILL.md) into
-a fresh session and asking in plain language. That matters: the skill supplies
-the craft, so the request can stay short. These are the actual requests, verbatim.
+The requests for the real-photo pages now on the front page are recorded next
+to each picture in [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md), and
+the editor's reading behind them is in [`images/real/BRIEFS.md`](images/real/BRIEFS.md).
+
+The requests below made the [earlier examples](EARLIER-EXAMPLES.md), whose
+sources are generated images, not camera photos. Each was made by loading
+[`SKILL.md`](../SKILL.md) into a fresh session and asking in plain language.
+These are the actual requests, verbatim.
 
 **The five editorial pages** (the bowl, the dog, the temple, the scooter, the
 crowd) share one request, plus a one-line editorial idea each:

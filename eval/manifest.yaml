@@ -70,12 +70,20 @@ execution:
 # Source provenance, stated after the fact (2026-12). The v0.5 coverage "person"
 # source was a third-party web image with no licence and a real person's face.
 # It was not generated. It and every image derived from it are withdrawn from
-# publication and the person result is not offered as evidence. Crowd and
-# product source origin is not recorded here.
+# publication and the person result is not offered as evidence. The crowd and
+# product (thermos) coverage sources are the maintainer's own phone photos.
 withdrawn_sources:
   - case: anchored_abstraction_coverage.person
     reason: third_party_web_image_unlicensed_real_face
     derived_images_removed: true
+
+source_provenance:
+  anchored_abstraction_coverage.crowd: maintainer_own_phone_photo
+  anchored_abstraction_coverage.product: maintainer_own_phone_photo
+  showcase_v2_pages: maintainer_own_phone_photos
+  directed_noodle_stall_carousel: maintainer_own_phone_photos
+  baseline_personal_fragments: generated_stand_ins
+  baseline_eiffel_and_temple_of_heaven: cc0
 
 score_scale:
   minimum: 0

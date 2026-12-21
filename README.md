@@ -64,7 +64,7 @@ It picks the mode from how you ask.
 - **DIRECTED.** Campaign work. Exact copy, CTA and logo are locked; the page still gets an idea.
 - **STUDIO.** Your grid, type and palette, each marked LOCK, GUIDE or OPEN. It works inside them.
 
-Earlier examples of all three, mostly from an older batch of Eric's photos, are in [earlier examples](docs/EARLIER-EXAMPLES.md).
+Earlier examples of all three, from an older batch of Eric's photos, are in [earlier examples](docs/EARLIER-EXAMPLES.md).
 
 ---
 

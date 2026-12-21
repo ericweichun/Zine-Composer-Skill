@@ -67,6 +67,16 @@ execution:
   blind_review_before_label_reveal: true
   generated_meta_showcase_not_valid_as_anti_template_proof: true
 
+# Source provenance, stated after the fact (2026-12). The v0.5 coverage "person"
+# source was a third-party web image with no licence and a real person's face.
+# It was not generated. It and every image derived from it are withdrawn from
+# publication and the person result is not offered as evidence. Crowd and
+# product source origin is not recorded here.
+withdrawn_sources:
+  - case: anchored_abstraction_coverage.person
+    reason: third_party_web_image_unlicensed_real_face
+    derived_images_removed: true
+
 score_scale:
   minimum: 0
   maximum: 5

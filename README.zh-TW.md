@@ -64,7 +64,7 @@ claude plugin install zine-composer --marketplace ericweichun/Zine-Composer-Skil
 - **DIRECTED**：做活動素材。文案、CTA、logo 一字不改，頁面照樣有想法。
 - **STUDIO**：網格、字體、配色是你的，每一項標成 LOCK、GUIDE 或 OPEN，它在裡面做事。
 
-三種用法的範例在[早期範例](docs/EARLIER-EXAMPLES.md)，那批用的是生成的照片，不是相機拍的。
+三種用法的早期範例在[這裡](docs/EARLIER-EXAMPLES.md)，大多用的是 Eric 更早拍的一批照片。
 
 ---
 

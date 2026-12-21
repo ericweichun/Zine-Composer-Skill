@@ -1,16 +1,25 @@
-# Earlier examples (generated source images)
+# Earlier examples
 
 These pages were the front page of this repository until December 2026. They
 still show what the skill does with an issue, a campaign and a locked design
 system, so they stay here.
 
-**Read them with one caveat.** The "photos" they start from were not taken with
-a camera. The noodle bowl, the night market, the dog, the temple, the concert,
-the flower seller and the thermos are photorealistic images generated for the
-test runs; only the Eiffel Tower and Temple of Heaven benchmark sources are real
-photographs (CC0, credited in [`RENDERER-RESULTS-v1.0.0-final-gate.md`](RENDERER-RESULTS-v1.0.0-final-gate.md)).
-For pages built from real phone photos, see the [README](../README.md) and
-[`images/real/v2/RECORD.md`](images/real/v2/RECORD.md).
+Where the sources came from:
+
+- **Eric Weng's own phone photos:** the noodle bowl, the scooter, the temple,
+  the concert and the dog, and so every page built on them (《流過今夜》, the
+  three-temperature zine, the case-file pages, the attention map).
+- **Generated stand-ins:** the ticket, chat log and table in the "pocketful"
+  spread. The test described them without supplying files, and the renderer
+  invented them ([`RENDERER-RESULTS-v1.0.0-final-gate.md`](RENDERER-RESULTS-v1.0.0-final-gate.md)).
+- **CC0 photographs:** the Eiffel Tower and the Temple of Heaven benchmarks,
+  credited in the same report.
+- **Withdrawn:** a flower-seller portrait used in the coverage test and the
+  STUDIO spreads was a third-party web image with no licence and a real
+  person's face. Every image made from it has been removed from the repository.
+
+For the newer pages built from Eric's photos, see the [README](../README.md)
+and [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md).
 
 ## One night became an issue: 《流過今夜》
 
@@ -71,7 +80,7 @@ Three photos from one night become a book. It names the idea before drawing (*ni
   <img src="images/showcase/zine-3up.jpg" width="100%" alt="A three-page zine: a cover where a photographic bowl of noodles sits under the title NIGHT HAS THREE TEMPERATURES; an inside page with a scooter under HEAT LEAVES THE BOWL, THE CITY KEEPS HUMMING; a closing page of a concert crowd under BY THE LAST SONG, THE WEATHER IS INSIDE US.">
 </p>
 
-A pocketful of junk works too. Four phone photos, a metro ticket, a late-night chat log:
+A pocketful of junk works too: night photos, a metro ticket, a late-night chat log (in this test, generated stand-ins for them):
 
 <p align="center">
   <img src="images/showcase/personal-bilingual.jpg" width="80%" alt="A spread built from night photographs, a metro ticket and a chat log, ending on the line: I thought I would remember this.">
@@ -99,32 +108,20 @@ STUDIO is FAST with the controls exposed. The whole editorial system opens up, a
 
 The locks here: a 12-column grid, one neutral grotesk, black / warm white / one signal red, documentary photography, no texture, no torn paper. Inside them, a three-spread issue about the people who keep a night market running:
 
-<p align="center">
-  <img src="images/showcase/studio-3up.jpg" width="100%" alt="Three spreads of NIGHT MARKET / ISSUE 01, all inside one locked system: an opening statement spread reading THE MARKET STAYS AWAKE BECAUSE THEY DO, a dense evidence spread with numbered documentary captions, and a quiet closing spread reading WHAT REMAINS IS THE ATTENTION.">
-</p>
+*The rendered spreads are no longer published: they reused a third-party photograph that has been withdrawn. The request is still in [EXAMPLES.md](EXAMPLES.md).*
 
-The system never breaks across the three spreads. What changes is what a magazine changes: an opening statement, a dense evidence field, a quiet close. And anti-convergence is never an excuse to break a LOCK.
+The system held across all three spreads. What changed is what a magazine changes: an opening statement, a dense evidence field, a quiet close. Anti-convergence is never an excuse to break a LOCK.
 
 ---
 
 ## Not a filter
 
-A different source, same law. One photograph of a flower seller, two runs, two materials: layered paper once, flat colour and vector foliage the second time. She stays true to the source in both.
+A different source, same law. One CC0 photograph of the Eiffel Tower, two runs, two materials: torn paper once, flat colour planes the second time. The tower stays true to the source in both.
 
 <p align="center">
-  <img src="images/showcase/aa-person-3up.jpg" width="100%" alt="The same photograph three times: the source, a version rebuilt in layered paper, and a version rebuilt in flat vector shapes.">
+  <img src="images/anchored-abstraction/source-tactile-clean.jpg" width="100%" alt="The same photograph three times: the CC0 source, a version rebuilt in torn paper, and a version rebuilt in flat colour planes.">
 </p>
 
 Ask any model for a zine and you get cream paper, a torn edge, one loud colour and a tiny caption. Every time. That bundle is the first thing this skill isn't allowed to reach for. If it could only do this with paper, it would just be a filter with extra steps, and the release gate treats that as a failure.
 
 The operator is called Anchored Abstraction. [How it works →](ANCHORED-ABSTRACTION.md)
-
----
-
-## The showcase, as one board
-
-Everything above, curated the way the release galleries were: assembled deterministically outside the renderer, like every comparison sheet in this repository.
-
-<p align="center">
-  <img src="images/showcase/gallery-board.jpg" width="100%" alt="A designed showcase board: section one is the five-page issue 流過今夜 with captions; section two is the three doors, the three-temperature zine, the noodle-stall carousel, the locked-system spreads; section three is the single pages. Dark header, numbered sections, one line per piece.">
-</p>

@@ -12,6 +12,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -26,3 +27,19 @@ jobs:
 
       - name: Compile deterministic tools
         run: python -m py_compile tools/*.py
+
+      # Everything below runs offline on CPU against images in the repository.
+      # No model downloads: rembg is never installed here.
+      - name: Install image tool dependencies
+        run: python -m pip install -r tools/requirements.txt opencv-python-headless pytest
+
+      - name: Pixel-true tests
+        run: python -m pytest -q tests
+
+      - name: Published pages carry the source subject unchanged
+        run: |
+          if [ -f docs/images/pixel-true/manifest.json ]; then
+            python tools/pixel_true.py check docs/images/pixel-true/manifest.json
+          else
+            echo "no published pixel-true pages yet"
+          fi

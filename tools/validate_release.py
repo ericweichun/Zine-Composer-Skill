@@ -46,7 +46,10 @@ USER_FACING_DOCS = [
     ROOT / "docs" / "EXAMPLES.md",
     ROOT / "docs" / "PRODUCTION-HANDOFF.md",
     ROOT / "docs" / "PIXEL-TRUE.md",
+    ROOT / "docs" / "EARLIER-EXAMPLES.md",
 ]
+
+SOCIAL_PREVIEW = ROOT / "docs" / "images" / "social-preview.png"
 
 
 class Report:
@@ -191,6 +194,19 @@ def validate_plugin(report: Report) -> None:
                  "marketplace.json must list the plugin once with source ./")
 
 
+def validate_social_preview(report: Report) -> None:
+    """GitHub's social preview: PNG, 1280x640, under 1 MB. Read from the IHDR chunk."""
+    if not report.check(SOCIAL_PREVIEW.is_file(), "missing docs/images/social-preview.png"):
+        return
+    with open(SOCIAL_PREVIEW, "rb") as handle:
+        header = handle.read(24)
+    if not report.check(header[:8] == b"\x89PNG\r\n\x1a\n", "social-preview.png is not a PNG"):
+        return
+    size = (int.from_bytes(header[16:20], "big"), int.from_bytes(header[20:24], "big"))
+    report.check(size == (1280, 640), f"social-preview.png is {size[0]}x{size[1]}, expected 1280x640")
+    report.check(SOCIAL_PREVIEW.stat().st_size < 1_000_000, "social-preview.png is 1 MB or larger")
+
+
 def validate_user_facing_docs(report: Report) -> None:
     for path in USER_FACING_DOCS:
         report.read(path)
@@ -299,6 +315,7 @@ def main() -> int:
     validate_version_consistency(report)
     validate_user_facing_docs(report)
     validate_plugin(report)
+    validate_social_preview(report)
     if not args.skip_evidence:
         validate_evidence(report)
     validate_internal_links(report)

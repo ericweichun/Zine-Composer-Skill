@@ -159,7 +159,7 @@ def main() -> int:
 
     save_jpeg(issue_book(), OUT / "issue-book.jpg")
     save_jpeg(labelled_grid([(page(s), page(p)) for s, p in zip(SOURCES, PAGES)], 420, label,
-                            ["Eric's photos (cropped or blurred where a stranger, plate or serial showed)",
+                            ["The author's photos (cropped or blurred where a stranger, plate or serial showed)",
                              "The pages, first valid render, no rerolls"]),
               OUT / "issue-sources.jpg")
     save_jpeg(labelled_grid_row([page("source-S1"), page("S1-river")], 520, label,

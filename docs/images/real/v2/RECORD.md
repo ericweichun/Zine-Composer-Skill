@@ -1,8 +1,8 @@
 # Final-line first-valid renders · 2026-12-21
 
-Source ownership: all seven originals are Eric Weng’s own phone photographs; private originals are not published. Every render used one independent image-generation call with only its named source attached and no prior generated image. No rerolls. Renderer: OpenAI built-in image generation, model identifier not exposed. All published files were re-encoded without EXIF/GPS. The images are generative interpretations, not pixel-identical source composites.
+Source ownership: all seven originals are the author’s own phone photographs; private originals are not published. Every render used one independent image-generation call with only its named source attached and no prior generated image. No rerolls. Renderer: OpenAI built-in image generation, model identifier not exposed. All published files were re-encoded without EXIF/GPS. The images are generative interpretations, not pixel-identical source composites.
 
-The editorial reading, thesis, page functions and exact text were established in BRIEFS.md on the companion branch before these calls. Eric then approved the seven final lines below; only those lines were substituted in the section 6 requests. Four earlier attempts for 01–04 used superseded lines and were **not published** in this directory.
+The editorial reading, thesis, page functions and exact text were established in BRIEFS.md on the companion branch before these calls. The author then approved the seven final lines below; only those lines were substituted in the section 6 requests. Four earlier attempts for 01–04 used superseded lines and were **not published** in this directory.
 
 ## 01 · 01-tower.jpg
 
@@ -216,7 +216,7 @@ is deterministic: same input, same bytes.
 |---|---|---|
 | S1-river.jpg | The rendered line's pixels are inpainted from the surrounding water (OpenCV Telea, radius 5) and the exact line 船一開，水一讓，江水分出一條路 is set in Noto Sans CJK TC Regular, 20 px, at the same place and width. | `5e79dcbbb89e374c442bcfcb01932961834cae10ccd77bdfb9ad06641579d499` |
 | 04-basket.jpg | The crude pink boxes of the first publication are gone. Starting again from the raw render, the two serial-number areas get a Gaussian blur (radius 7) inside feathered rectangles. The renderer had already softened them, but one serial letter was still legible. | `f368fae0110db801727d01f7477aeb8221347f450fdea54b1a9f54ab6b2d3a6d` |
-| source-04.jpg | Rebuilt from Eric's original photo (scaled to 975×1300) with the same soft blur on both serial numbers, replacing the pink boxes. No EXIF written. | original photo `97de3b148f83f956510ac28225086a5f80fdcba5efe489ba40efdd2dc690ba96` |
+| source-04.jpg | Rebuilt from the author's original photo (scaled to 975×1300) with the same soft blur on both serial numbers, replacing the pink boxes. No EXIF written. | original photo `97de3b148f83f956510ac28225086a5f80fdcba5efe489ba40efdd2dc690ba96` |
 
 05-cutlet is also published in a pixel-true version, with the real cutlet's
 pixels put back into the render: see [`PIXEL-TRUE.md`](../../../PIXEL-TRUE.md).

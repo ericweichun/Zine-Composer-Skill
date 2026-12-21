@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Front page rebuilt around Eric Weng's own phone photos: the five-page issue
+- Front page rebuilt around the author's own phone photos: the five-page issue
   仰角／俯角 and two Anchored Abstraction pages, first valid renders, with every
   request and post-render correction in docs/images/real/v2/RECORD.md.
 - tools/pixel_true.py: put the photo's own pixels back into a render and prove

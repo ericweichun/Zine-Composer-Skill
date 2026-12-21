@@ -6,7 +6,7 @@ system, so they stay here.
 
 Where the sources came from:
 
-- **Eric Weng's own phone photos:** the noodle bowl, the scooter, the temple,
+- **The author's own phone photos:** the noodle bowl, the scooter, the temple,
   the concert and the dog, and so every page built on them (《流過今夜》 with its
   closing dog page, the three-temperature zine, the case-file pages, the
   attention map, the 0.8 km expedition), the noodle-stall carousel, and the
@@ -20,7 +20,7 @@ Where the sources came from:
   STUDIO spreads was a third-party web image with no licence and a real
   person's face. Every image made from it has been removed from the repository.
 
-For the newer pages built from Eric's photos, see the [README](../README.md)
+For the newer pages built from the author's photos, see the [README](../README.md)
 and [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md).
 
 ## One night became an issue: 《流過今夜》

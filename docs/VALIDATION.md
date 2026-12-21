@@ -65,7 +65,7 @@ unprompted, and respects LOCK dimension by dimension.
   Heaven benchmarks are CC0. The personal-fragments fixture used generated
   stand-ins. The person coverage source was a third-party web image and has
   been withdrawn (above).
-- Since December 2026 the front page uses a new set of Eric's phone photos
+- Since December 2026 the front page uses a new set of the author's phone photos
   (eight sources, seven pages, all first-valid; see
   [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md)). Those pages were
   reviewed by eye, not scored against this gate.

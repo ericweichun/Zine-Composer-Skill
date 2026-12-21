@@ -8,13 +8,13 @@
   <img src="docs/images/real/river-2up.jpg" width="100%" alt="左：漓江和一艘遊船的照片。右：完成的頁面，船後的江水沿著水痕變成一層一層的剪紙。字：船一開，水一讓，江水分出一條路">
 </p>
 
-船、山和岸邊都是原本的照片，只有船尾的水痕變成一層層剪紙。從哪裡開始轉化，由畫面裡真的在流動的東西決定：水痕、雨、煙、光。
+船、山和岸邊保留照片的樣子，只有船尾的水痕變成一層層剪紙。從哪裡開始轉化，由畫面裡真的在流動的東西決定：水痕、雨、煙、光。
 
 <p align="center">
   <img src="docs/images/real/cathedral-2up.jpg" width="80%" alt="左：教堂照片，裁在人群上方。右：完成的頁面，雨變成一片直線網點，人群變成平塗的傘。字：尖塔朝上，傘也朝上。">
 </p>
 
-同一個做法換一種材質：雨絲成了網點，人群只剩下傘，教堂本身不動。這是一種轉化方法，不是一套濾鏡。[Anchored Abstraction 怎麼運作 →](docs/ANCHORED-ABSTRACTION.md)
+同一個做法換一種材質：雨絲成了網點，人群只剩下傘，教堂維持照片的樣子。這是一種轉化方法，不是一套濾鏡。[Anchored Abstraction 怎麼運作 →](docs/ANCHORED-ABSTRACTION.md)
 
 ## 一組照片，一本刊物
 
@@ -28,7 +28,7 @@
   <img src="docs/images/real/issue-sources.jpg" width="100%" alt="上排是五張原始照片，下排是用它們做出來的五頁。">
 </p>
 
-每一頁的原圖都附在下方，陌生人的臉、車牌和鈔票序號已經裁切或模糊。第 02 頁保留了一個限制：即使要求照片不動，生圖模型還是重繪了街景。每頁送出的完整指令在 [RECORD.md](docs/images/real/v2/RECORD.md)，主題怎麼推出來的在 [BRIEFS.md](docs/images/real/BRIEFS.md)。
+每一頁都附上原圖對照，陌生人的臉、車牌和鈔票序號已經裁切或模糊。第 02 頁保留了一個限制：即使要求照片不動，生圖模型還是重繪了街景。每頁送出的完整指令在 [RECORD.md](docs/images/real/v2/RECORD.md)，主題怎麼推出來的在 [BRIEFS.md](docs/images/real/BRIEFS.md)。
 
 ## 安裝
 

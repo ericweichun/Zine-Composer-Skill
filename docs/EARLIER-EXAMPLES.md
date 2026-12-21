@@ -7,8 +7,10 @@ system, so they stay here.
 Where the sources came from:
 
 - **Eric Weng's own phone photos:** the noodle bowl, the scooter, the temple,
-  the concert and the dog, and so every page built on them (《流過今夜》, the
-  three-temperature zine, the case-file pages, the attention map).
+  the concert and the dog, and so every page built on them (《流過今夜》 with its
+  closing dog page, the three-temperature zine, the case-file pages, the
+  attention map, the 0.8 km expedition), the noodle-stall carousel, and the
+  thermos and crowd sources of the coverage test.
 - **Generated stand-ins:** the ticket, chat log and table in the "pocketful"
   spread. The test described them without supplying files, and the renderer
   invented them ([`RENDERER-RESULTS-v1.0.0-final-gate.md`](RENDERER-RESULTS-v1.0.0-final-gate.md)).

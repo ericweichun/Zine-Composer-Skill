@@ -2,7 +2,7 @@
 
 The skill asks the renderer to keep the photographed subject and transform only
 the rest. Renderers mostly do, by eye. They still redraw every pixel. On the
-thermos page published in this repository in August 2026, 258,998 of the
+thermos page published in this repository in August 2026 (from Eric's own photo), 258,998 of the
 260,744 pixels inside the subject differ from the source photo (mean difference
 7 levels out of 255, worst 118). Nobody would notice by looking. It is still
 not the photo.

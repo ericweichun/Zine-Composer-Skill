@@ -37,7 +37,8 @@ third-party image taken from the web, with no licence and a real person's face.
 It was not generated and it was not ours to publish, so the source and every
 image made from it have been removed from this repository, and the person result
 is no longer offered as evidence. What remains published for this layer is the
-crowd and product cases (four of the six runs; the product pair is in
+crowd and product cases (four of the six runs, both from Eric Weng's own
+phone photos; the product pair is in
 `images/showcase/`, the crowd images are not in this repository) and the CC0 Eiffel Tower pair in
 [`ANCHORED-ABSTRACTION.md`](ANCHORED-ABSTRACTION.md). Faces, the strictest case,
 are therefore untested in the published evidence.
@@ -58,12 +59,12 @@ unprompted, and respects LOCK dimension by dimension.
 
 - Scoring was performed by the maintainer, not an independent panel.
 - Source provenance. The 1.0.0 showcase pages (the noodle bowl, scooter,
-  temple, concert and dog, and the issue 《流過今夜》) start from Eric Weng's own
-  phone photos. The Eiffel Tower and Temple of Heaven benchmarks are CC0. The
-  personal-fragments fixture used generated stand-ins. The person coverage
-  source was a third-party web image and has been withdrawn (above). The
-  origin of the crowd and product coverage sources is not recorded in this
-  repository.
+  temple, concert and dog, the issue 《流過今夜》, the noodle-stall carousel and
+  the riverside expedition) and the crowd and product (thermos) coverage
+  sources are Eric Weng's own phone photos. The Eiffel Tower and Temple of
+  Heaven benchmarks are CC0. The personal-fragments fixture used generated
+  stand-ins. The person coverage source was a third-party web image and has
+  been withdrawn (above).
 - Since December 2026 the front page uses a new set of Eric's phone photos
   (eight sources, seven pages, all first-valid; see
   [`images/real/v2/RECORD.md`](images/real/v2/RECORD.md)). Those pages were

@@ -93,24 +93,24 @@ Issue DNA.
   tear, anywhere in the issue; paper is spent once, on the river page.
 - **Density wave:** 01 open → 02 medium → 03 dense → 04 quiet → 05 quiet.
 
-Every line below was written to SKILL.md §32 (Voice) and passes its three
-checks: each names something visible in its own photo (a tower of 600-odd metres, a moon
-and a car, a plaque between two fans, one basket and one note, a finished
-plate), none could sit on another photo of the same kind, and each page has
-one line to quote. The cover ("I am standing on the lowest step") and the
-closing ("what I looked up at is still there; this plate, I finished") answer
-each other. Page 04 is deliberately deadpan, an inventory line.
+The page lines are Eric's final wording, edited from drafts written to
+SKILL.md §32 (Voice). Each names something visible in its own photo (a tower
+of 600-odd metres, a moon over a street, two fans beside a plaque, a note in a
+basket, a finished plate), and each reads the way a person would say it. The
+cover (looking up from the lowest step, it does not seem that far) and the
+closing (what I looked up at is still there; this plate, I did finish) answer
+each other. Use them character for character.
 
 Exact text (deterministic layer; if the renderer garbles any of it, the page
 fails and the text is set afterwards in type):
 
 | Page | Text |
 |---|---|
-| 01 | 仰角／俯角 · 廣州塔六百多公尺，我站在最下面一階。 · 01 仰 |
-| 02 | 月亮跟著車子，走完了一整條街。 · 02 仰 |
-| 03 | 米其林的牌子，夾在兩台電風扇中間。 · captions 電風扇，兩台 / 營業時間：九點 · 03 平 |
-| 04 | 竹籃一只，兩千元一張。洗完，帶回去花。 · 04 俯 |
-| 05 | 抬頭看的都還在那裡。這一盤，吃完了。 · 05 俯 |
+| 01 | 仰角／俯角 · 廣州塔六百多公尺，從最下面那一階看上去，好像也沒有說很遠 · 01 仰 |
+| 02 | 開了一整條街，月亮一直跟在身旁 · 02 仰 |
+| 03 | 拿到米其林了，電風扇還是老樣子那兩台 · captions 電風扇，兩台 / 營業時間：九點 · 03 平 |
+| 04 | 兩千塊放進竹籃洗一下，洗完還是要拿回去花 · 04 俯 |
+| 05 | 抬頭看的那些都還在，這一盤倒是吃完了 · 05 俯 |
 
 ## 4. Standalone pages — Anchored Abstraction at full strength
 
@@ -156,7 +156,7 @@ Composition: strong vertical directionality. Extreme scale contrast: the tower i
 
 Type, small and exact:
 - top left, large serif: 仰角／俯角
-- under it, small sans: 廣州塔六百多公尺，我站在最下面一階。
+- under it, small sans: 廣州塔六百多公尺，從最下面那一階看上去，好像也沒有說很遠
 - bottom right, small sans: 01 仰
 No other text. No paper, no torn edges, no grain, no halftone, no stickers, no frames.
 Privacy: no face recognisable; any person is a silhouette.
@@ -174,7 +174,7 @@ Thesis of the issue: the year splits into things you look up at and things you h
 Keep the photograph whole and untransformed, full bleed, true colour: the full moon inside its lit cloud, the power poles and wires, the palm on the left, the street lights, the oncoming headlights, the yellow double centre line curving away. Do not add paper, collage, frames or any abstract field. This page is purely photographic.
 
 Type behaviour: the text annotates the image by hanging from the photograph's own power lines. Set one sentence in small documentary sans, its baseline sitting on the longest horizontal wire across the sky, reading left to right along it:
-月亮跟著車子，走完了一整條街。
+開了一整條街，月亮一直跟在身旁
 Bottom right, small sans: 02 仰
 No other text.
 
@@ -199,7 +199,7 @@ Evidence: add two smaller secondary crops of the same photograph, placed like ex
 Background figures: the staff in red aprons stay as red-apron shapes only, out of focus, no facial detail.
 
 Type, small documentary sans, set as a caption under the main image:
-米其林的牌子，夾在兩台電風扇中間。
+拿到米其林了，電風扇還是老樣子那兩台
 Bottom right: 03 平
 No other text. Composition: collision, dense, high crop pressure, aligned to a strict grid. No paper, no torn edges, no stickers, no tape, no grain.
 Privacy: no face recognisable.
@@ -220,8 +220,8 @@ Transform, lightly: the green bamboo slats under the basket become flat bands of
 
 Composition: isolation, top-down, quiet. The basket is the page.
 
-Type, small documentary sans, set flat like an inventory line under the basket:
-竹籃一只，兩千元一張。洗完，帶回去花。
+Type, small documentary sans, under the basket:
+兩千塊放進竹籃洗一下，洗完還是要拿回去花
 Bottom right: 04 俯
 No other text. No paper, no torn edges, no grain, no stickers.
 ```
@@ -242,7 +242,7 @@ Transform: everything behind the table (the room, the wall, other diners) become
 Composition: gravity, downward. The plate sits low and large; the upper part of the page is the dark mass with a lot of quiet.
 
 Type, typographic silence: one line, small sans, in the dark upper area:
-抬頭看的都還在那裡。這一盤，吃完了。
+抬頭看的那些都還在，這一盤倒是吃完了
 Bottom right: 05 俯
 No other text. No paper, no torn edges, no grain, no frames.
 Privacy: no face recognisable.
@@ -260,7 +260,7 @@ Protect, photographic and true colour: the karst peaks, the bamboo bank on the r
 Transform the river only. The seam between photograph and paper is the boat's real wake: starting at the stern of the boat, a torn paper edge follows the line of the wake and the river current toward the bottom of the page. On the far side of that edge, the river water becomes layered cut paper in the river's own colours (the dark green-grey of the water, the lighter green of the reflection near the bank), one paper layer per band of current, each layer casting a small real shadow on the layer under it. Do not tear anywhere the wake and the current do not go. The paper must look physically built: visible fibre at the torn edge, layers at slightly different heights.
 
 One line of text, small sans, bottom left, quiet:
-船開過去，水才分成兩半。
+船一開，水一讓，江水分出一條路
 No other text. No cream paper background, no stickers, no tape, no frames, no added accent colour.
 Privacy: passengers on the boat stay tiny with no facial detail.
 ```

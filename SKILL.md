@@ -243,7 +243,7 @@ text_as_object:
 text_image_dependency:
 ```
 
-Important text must remain readable.
+Important text must remain readable. What the text says follows §32.
 
 # 10. Type / image relationship
 
@@ -731,7 +731,7 @@ Compile only what a renderer can act on and a reader could see:
 2. protected elements and hard avoids
 3. page / spread function and reader movement
 4. composition force with its parameters, and the dominant hierarchy
-5. typography strategy and the type/image relationship
+5. typography strategy, the type/image relationship, and the exact page lines written to §32
 6. image behavior: source allocation, and the Anchored Abstraction map with its scene invariants when used
 7. structural color semantics and boundary treatment
 8. material process and which production artifacts are allowed
@@ -844,3 +844,30 @@ Two tiers. A blocker failing means the work is not finished, however good it loo
 - Compressed forms derive from source structure rather than generic blobs, and any source-shape continuation carries meaning rather than decorating (§11.2, §11.6).
 - Structural color changes composition or interpretation; if removing it changes nothing, it was decoration (§11.7).
 - Decoration has not become content, and novelty was not manufactured for its own sake.
+- Every line of page text passes the Voice checks (§32).
+# 32. Voice
+
+The words on a page are part of the evidence. A line that could sit on any night, any table, any landscape has failed, however pretty it sounds.
+
+- **One image per line, taken from the material**: an object, a time, a number, a sign that is actually there. No mood adjectives (gentle, quiet, ordinary, warm; 溫柔、靜謐、美好).
+- **Rename the familiar once**: give a real thing a new name that carries the thesis (steam → the day's receipt). At most one such move per page.
+- **Concrete verbs**, one main verb per line.
+- **The headline is the conclusion or the reader's question.** A question is answered on the same page.
+- **Cover and closing talk to each other.** The last line answers or turns the first.
+- **Register follows the material.** Play pages may be deadpan (a field report, a manifest, an inventory). Quiet pages are short and plain. Not every page is poetic.
+- **Each page has one line a reader would remember.** Captions are evidence (what, where, when), not more poetry.
+- **zh-TW**: natural Taiwan Mandarin, short clauses, at most two commas per sentence, no 翻譯腔. **English**: plain words; no whisper, tapestry, testament, liminal.
+- **Do not overdo it**: "not X but Y" at most once per issue; no dash chains; no rhyming slogans; no absolute claims.
+- For material from a Chinese-speaking setting, write the primary line in zh-TW; bilingual is fine.
+
+| Flat | Rewritten | Why |
+|---|---|---|
+| The table holds the evening | 聖誕樹在瓶子裡，雪下在豬排上。 | two things in the photo; the cheese renamed once |
+| the day loosens its edge | 月亮跟著車子，走完了一整條街。 | moon, car, street are all in the frame; one verb |
+| ordinary places hold a night's light | 米其林的牌子，夾在兩台電風扇中間。 | deadpan fact; the contradiction does the work |
+
+Before delivery, check every line:
+
+1. Cover the photo. Could this line sit on another photo of the same kind? If yes, rewrite it.
+2. Read it aloud. Does it sound like a person said it?
+3. Point to the one line per page someone would quote. If there is none, the page has no voice yet.

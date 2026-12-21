@@ -43,7 +43,7 @@ Privacy: no face recognisable; any person is a silhouette.
 - Renderer: OpenAI built-in image generation; model identifier not exposed
 - Date: 2026-12-21; first-valid: yes; rerolls: 0
 - Source privacy: Cropped above the vehicles, removing plates and drivers from the published source panel.
-- Render review: Visible sentence and folio appear correct. Plates and driver faces are unreadable. The renderer changed some photographic details despite the untransformed-photo request.
+- Render review: Visible sentence and folio appear correct. Plates and driver faces are unreadable. **The request asked for the photograph untransformed; the renderer still redrew it.** Compare with the source panel: the cloud shape, the poles and wires, the buildings and the cars all drifted. Read this page as a generated interpretation of the photo, not the photo.
 
 **Exact renderer request:**
 
@@ -101,8 +101,8 @@ Privacy: no face recognisable.
 - First-valid result: [04-basket.jpg](04-basket.jpg)
 - Renderer: OpenAI built-in image generation; model identifier not exposed
 - Date: 2026-12-21; first-valid: yes; rerolls: 0
-- Source privacy: Both serial-number areas blurred deterministically in the source panel and published render; the note is shown only as a small, angled part of the page.
-- Render review: Visible sentence and folio appear correct. The renderer invented/garbled some lettering on the wooden ladle; do not treat that object text as evidence. Both serial areas were blurred after rendering.
+- Source privacy: Both serial-number areas carry a soft blur in the source panel and in the published render (post-render correction below).
+- Render review: Visible sentence and folio appear correct. **The lettering on the ladle is the renderer's guess, not the real 三光稲荷神社 inscription;** some characters are wrong. It is left as rendered and flagged here rather than repainted with characters nobody photographed.
 
 **Exact renderer request:**
 
@@ -161,7 +161,7 @@ Privacy: no face recognisable.
 - Renderer: OpenAI built-in image generation; model identifier not exposed
 - Date: 2026-12-21; first-valid: yes; rerolls: 0
 - Source privacy: Full frame; boat passengers are too small for facial detail.
-- Render review: Visible sentence appears correct. Boat passengers remain tiny without facial detail.
+- Render review: The renderer set the line with a doubled comma (船一開，，水一讓). Corrected after rendering (below). Boat passengers remain tiny without facial detail.
 
 **Exact renderer request:**
 
@@ -204,3 +204,19 @@ One line of text, small sans, at the bottom:
 No other text. No paper, no torn edges, no grain, no stickers.
 Privacy: no face recognisable; no person drawn with facial detail.
 ```
+
+## Post-render corrections
+
+No page was rerendered. Three files were corrected after rendering, each by
+[`tools/correct_real_pages.py`](../../../../tools/correct_real_pages.py) from
+the renderer's own first-valid PNG (kept privately; hashes below). The script
+is deterministic: same input, same bytes.
+
+| File | Correction | Raw render SHA-256 |
+|---|---|---|
+| S1-river.jpg | The rendered line's pixels are inpainted from the surrounding water (OpenCV Telea, radius 5) and the exact line 船一開，水一讓，江水分出一條路 is set in Noto Sans CJK TC Regular, 20 px, at the same place and width. | `5e79dcbbb89e374c442bcfcb01932961834cae10ccd77bdfb9ad06641579d499` |
+| 04-basket.jpg | The crude pink boxes of the first publication are gone. Starting again from the raw render, the two serial-number areas get a Gaussian blur (radius 7) inside feathered rectangles. The renderer had already softened them, but one serial letter was still legible. | `f368fae0110db801727d01f7477aeb8221347f450fdea54b1a9f54ab6b2d3a6d` |
+| source-04.jpg | Rebuilt from Eric's original photo (scaled to 975×1300) with the same soft blur on both serial numbers, replacing the pink boxes. No EXIF written. | original photo `97de3b148f83f956510ac28225086a5f80fdcba5efe489ba40efdd2dc690ba96` |
+
+05-cutlet is also published in a pixel-true version, with the real cutlet's
+pixels put back into the render: see [`PIXEL-TRUE.md`](../../../PIXEL-TRUE.md).

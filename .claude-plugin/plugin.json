@@ -1,0 +1,11 @@
+{
+  "name": "zine-composer",
+  "description": "Turns photos and notes into an editorial zine: it decides what the issue is about first, then plans and briefs the pages.",
+  "version": "1.0.0",
+  "author": { "name": "Eric Weng", "url": "https://github.com/ericweichun" },
+  "homepage": "https://github.com/ericweichun/Zine-Composer-Skill",
+  "repository": "https://github.com/ericweichun/Zine-Composer-Skill",
+  "license": "MIT",
+  "keywords": ["zine", "editorial", "design", "photography", "skill"],
+  "skills": "./"
+}

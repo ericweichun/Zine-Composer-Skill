@@ -1,3 +1,7 @@
-# Only the artifact-composition scripts need third-party packages.
+# Only the image tools need third-party packages.
 # validate_release.py is stdlib-only and runs without installing anything.
 Pillow>=10.0
+numpy>=1.24
+# Optional:
+#   opencv-python-headless  pixel_true.py --align features, mask --method grabcut
+#   rembg                   pixel_true.py mask --method rembg (downloads a model on first use)

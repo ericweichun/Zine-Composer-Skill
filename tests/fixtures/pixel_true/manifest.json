@@ -1,0 +1,11 @@
+{
+  "pages": [
+    {
+      "page": "page.png",
+      "source": "source.png",
+      "mask": "mask.png",
+      "offset": [6, 4],
+      "feather": 1
+    }
+  ]
+}

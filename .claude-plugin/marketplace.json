@@ -1,0 +1,14 @@
+{
+  "name": "zine-composer",
+  "owner": { "name": "Eric Weng", "url": "https://github.com/ericweichun" },
+  "metadata": {
+    "description": "Editorial Zine Composer: one skill that turns photos and notes into a designed zine."
+  },
+  "plugins": [
+    {
+      "name": "zine-composer",
+      "source": "./",
+      "description": "Turns photos and notes into an editorial zine: it decides what the issue is about first, then plans and briefs the pages."
+    }
+  ]
+}

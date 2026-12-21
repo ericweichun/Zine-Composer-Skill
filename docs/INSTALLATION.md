@@ -40,24 +40,40 @@ reliable — see [exact text and assets](#exact-text-and-assets).
 
 ## Option B — install it as a skill
 
-For runtimes that discover skills from a folder, including Claude Code.
+### Claude Code, one command
+
+```bash
+claude plugin install zine-composer --marketplace ericweichun/Zine-Composer-Skill
+```
+
+This needs Claude Code 2.1.275 or later. On older versions, or from inside a
+session, it is two steps:
+
+```text
+/plugin marketplace add ericweichun/Zine-Composer-Skill
+/plugin install zine-composer@zine-composer
+```
+
+The plugin is this repository: [`.claude-plugin/plugin.json`](../.claude-plugin/plugin.json)
+points at the root `SKILL.md`, so there is no second copy to drift. Start a new
+session after installing. `claude plugin details zine-composer@zine-composer`
+should list one skill, `zine-composer`.
+
+### Any runtime with a skills folder, by hand
 
 ```bash
 git clone https://github.com/ericweichun/Zine-Composer-Skill.git
-```
-
-Then place `SKILL.md` where your runtime looks for skills. For Claude Code that
-is a named folder under `.claude/skills/` in your project, or `~/.claude/skills/`
-for every project:
-
-```bash
 mkdir -p ~/.claude/skills/zine-composer
 cp Zine-Composer-Skill/SKILL.md ~/.claude/skills/zine-composer/
 ```
 
-The skill declares itself as `zine-composer`. Start a new session and
-ask for an editorial zine, a visual essay, a publication system, or a
-source-preserving photo abstraction — the runtime should select it on its own.
+That is the Claude Code location (`~/.claude/skills/` for every project, or
+`.claude/skills/` inside one project). Other runtimes have their own folder;
+the file is the same.
+
+Then ask for an editorial zine, a visual essay, a publication system, or a
+source-preserving photo abstraction. The runtime should pick the skill on its
+own.
 
 **You'll know it worked** the same way as Option A: the reply starts with the
 idea, not the styling.

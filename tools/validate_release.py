@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -18,6 +19,8 @@ from urllib.parse import unquote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 
 MANIFEST = ROOT / "eval" / "manifest.yaml"
+PLUGIN = ROOT / ".claude-plugin" / "plugin.json"
+MARKETPLACE = ROOT / ".claude-plugin" / "marketplace.json"
 CHECKSUMS = ROOT / "artifacts" / "renderer-run-20260808-openai-imagegen-wm1" / "checksums.sha256"
 
 MARKDOWN_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
@@ -42,6 +45,7 @@ USER_FACING_DOCS = [
     ROOT / "docs" / "ANCHORED-ABSTRACTION.md",
     ROOT / "docs" / "EXAMPLES.md",
     ROOT / "docs" / "PRODUCTION-HANDOFF.md",
+    ROOT / "docs" / "PIXEL-TRUE.md",
 ]
 
 
@@ -162,6 +166,31 @@ def validate_version_consistency(report: Report) -> None:
         )
 
 
+def validate_plugin(report: Report) -> None:
+    """The Claude Code plugin must install the root SKILL.md under its own name and version."""
+    try:
+        plugin = json.loads(report.read(PLUGIN) or "null")
+        market = json.loads(report.read(MARKETPLACE) or "null")
+    except ValueError as exc:
+        report.fail(f"plugin manifest is not valid JSON: {exc}")
+        return
+    if plugin is None or market is None:
+        return
+    skill_text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    parts = split_frontmatter(skill_text)
+    skill_name = scalar(parts[0], "name") if parts else None
+    version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+    report.check(plugin.get("name") == skill_name,
+                 f"plugin.json name {plugin.get('name')!r} differs from SKILL.md name {skill_name!r}")
+    report.check(plugin.get("version") == version,
+                 f"plugin.json version {plugin.get('version')!r} differs from VERSION {version!r}")
+    report.check(plugin.get("skills") == "./",
+                 "plugin.json must point skills at the repository root so the root SKILL.md is the one installed")
+    entries = [p for p in market.get("plugins", []) if p.get("name") == plugin.get("name")]
+    report.check(len(entries) == 1 and entries[0].get("source") == "./",
+                 "marketplace.json must list the plugin once with source ./")
+
+
 def validate_user_facing_docs(report: Report) -> None:
     for path in USER_FACING_DOCS:
         report.read(path)
@@ -269,6 +298,7 @@ def main() -> int:
     validate_skill(report)
     validate_version_consistency(report)
     validate_user_facing_docs(report)
+    validate_plugin(report)
     if not args.skip_evidence:
         validate_evidence(report)
     validate_internal_links(report)

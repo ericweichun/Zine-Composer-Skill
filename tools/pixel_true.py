@@ -205,10 +205,14 @@ def make_mask_rembg(source_path: Path) -> np.ndarray:
 def _largest_component(mask: np.ndarray) -> np.ndarray:
     cv2 = _require_cv2("mask cleanup")
     count, labels, stats, _ = cv2.connectedComponentsWithStats(mask.astype(np.uint8), 8)
-    if count <= 2:
-        return mask
-    largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
-    return labels == largest
+    if count > 2:
+        largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+        mask = labels == largest
+    # Fill holes: background not reachable from the image border is subject.
+    outside = np.zeros((mask.shape[0] + 4, mask.shape[1] + 4), np.uint8)
+    canvas = np.pad(mask.astype(np.uint8) * 255, 1)
+    cv2.floodFill(canvas, outside, (0, 0), 128)
+    return canvas[1:-1, 1:-1] != 128
 
 
 def _require_cv2(feature: str):
@@ -515,9 +519,11 @@ def cmd_composite(args: argparse.Namespace) -> int:
     if args.board:
         save_image(board([
             (background, "render (resampled to source scale)" if placement.scale != 1 else "render"),
-            (heatmap(background, before_diff), f"render vs source: {before.mismatched_pixels} px differ"),
+            (heatmap(background, before_diff),
+             f"render vs photo: {before.mismatched_pixels:,} of {before.protected_pixels:,} px differ"),
             (page, "composited page"),
-            (heatmap(page, after_diff), f"page vs source: {after.mismatched_pixels} px differ"),
+            (heatmap(page, after_diff),
+             f"page vs photo: {after.mismatched_pixels:,} of {after.protected_pixels:,} px differ"),
         ]), args.board, allow_lossy=True)
     if args.report:
         Path(args.report).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

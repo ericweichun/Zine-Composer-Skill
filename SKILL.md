@@ -866,6 +866,20 @@ The words on a page are part of the evidence. A line that could sit on any night
 | the day loosens its edge | 月亮跟著車子，走完了一整條街。 | moon, car, street are all in the frame; one verb |
 | ordinary places hold a night's light | 米其林的牌子，夾在兩台電風扇中間。 | deadpan fact; the contradiction does the work |
 
+The rewrite above is correct but still written. The editor's final lines for the same photos sound spoken. Rhythm rules:
+
+- **No comma between subject and verb.** Break where a speaker breathes, not where grammar allows.
+- **Vary sentence shapes** across an issue: a long arc, a list of beats, a plain clause, a reversal.
+- **Spoken words over written ones** (倒是、還是、好像也沒有說, not 抵達、留存).
+
+| Written | Spoken (final) |
+|---|---|
+| 廣州塔六百多公尺，我站在最下面一階。 | 廣州塔六百多公尺，從最下面那一階看上去，好像也沒有說很遠 |
+| 月亮跟著車子，走完了一整條街。 | 開了一整條街，月亮一直跟在身旁 |
+| 米其林的牌子，夾在兩台電風扇中間。 | 拿到米其林了，電風扇還是老樣子那兩台 |
+| 抬頭看的都還在那裡。這一盤，吃完了。 | 抬頭看的那些都還在，這一盤倒是吃完了 |
+| 船開過去，水才分成兩半。 | 船一開，水一讓，江水分出一條路 |
+
 Before delivery, check every line:
 
 1. Cover the photo. Could this line sit on another photo of the same kind? If yes, rewrite it.

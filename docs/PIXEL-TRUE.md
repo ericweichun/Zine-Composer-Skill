@@ -12,6 +12,32 @@ rendering. It takes the source photo, the rendered page and a subject mask, puts
 the source's own pixels back, and writes a report and a heatmap that show the
 protected region is byte-identical to the source.
 
+## On a real page
+
+The closing page of 《仰角／俯角》 was rendered from Eric's photo of a cutlet.
+The renderer was asked to keep the cutlet photographic and true; it redrew it.
+
+![Render, heatmap, composited page, heatmap](images/pixel-true/05-cutlet-board.jpg)
+
+| | |
+|---|---|
+| Source | Eric's photo, scaled to 750×1000 (SHA-256 `985b292a2751…` for that scaled PNG) |
+| Mask | GrabCut from the box `345,555,404,330`, holes filled |
+| Alignment | `features`: 551 RANSAC inliers, scale 1.473 (render pixels per photo pixel), rotation 0.18° |
+| Render vs photo | 82,873 of 82,874 protected pixels differ (mean 44, worst 239) |
+| Published page vs photo | 0 of 82,874 differ, feather 2 px |
+
+The published files are in [`images/pixel-true/`](images/pixel-true/): the
+lossless page, the subject cut out of the photo (everything else transparent,
+so the stranger diners behind the table are not in it), and
+[`manifest.json`](images/pixel-true/manifest.json), which CI checks. The page
+is the render resampled to the photo's scale, 762×952; the JPEG page in the
+issue is the plain render.
+
+When you crop the cut-out, keep a margin of at least the feather width around
+the mask. The first attempt here cropped tight, and the check failed on 4
+edge pixels: at the crop border the mask could not be eroded the same way.
+
 ## Use
 
 ```bash
@@ -85,5 +111,5 @@ FAIL page.png: 1032 of 1033 protected pixels differ (max diff 6)
 1 failed, 13 passed
 ```
 
-After `pixel_true.py composite` writes the page, it passes (14 passed). The
+After `pixel_true.py composite` writes the page, it passes. The
 same gate runs on every manifest of published pages.

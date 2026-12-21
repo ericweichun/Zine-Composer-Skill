@@ -1,0 +1,14 @@
+{
+  "pages": [
+    {
+      "page": "05-cutlet-page.webp",
+      "source": "05-cutlet-subject.png",
+      "mask": "05-cutlet-subject.png",
+      "offset": [
+        340,
+        569
+      ],
+      "feather": 2
+    }
+  ]
+}

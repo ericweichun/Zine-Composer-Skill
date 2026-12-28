@@ -68,4 +68,4 @@ Early examples of all three modes are in [docs/EARLIER-EXAMPLES.md](docs/EARLIER
 
 [Install](docs/INSTALLATION.md) · [Quick start](docs/QUICKSTART.md) · [Examples](docs/EXAMPLES.md) · [Pixel-true](docs/PIXEL-TRUE.md) · [Validation](docs/VALIDATION.md) · [All docs](docs/)
 
-Version 1.0.0 · MIT licensed, see [`LICENSE`](LICENSE).
+Version 1.1.0 · MIT licensed, see [`LICENSE`](LICENSE).

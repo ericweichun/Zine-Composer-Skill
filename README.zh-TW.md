@@ -68,4 +68,4 @@ ChatGPT、Claude app 或其他能生圖的 AI：複製 [`SKILL.md`](SKILL.md) �
 
 [安裝](docs/INSTALLATION.md) · [快速開始](docs/QUICKSTART.md) · [範例](docs/EXAMPLES.md) · [像素還原](docs/PIXEL-TRUE.md) · [驗證方式](docs/VALIDATION.md) · [其他文件](docs/)
 
-版本 1.0.0 · MIT 授權，見 [`LICENSE`](LICENSE)。
+版本 1.1.0 · MIT 授權，見 [`LICENSE`](LICENSE)。

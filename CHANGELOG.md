@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 - 2026-12-28
 
 - Front page rebuilt around the author's own phone photos: the five-page issue
   仰角／俯角 and two Anchored Abstraction pages, first valid renders, with every
@@ -12,6 +12,9 @@
 - Earlier examples moved to docs/EARLIER-EXAMPLES.md with each source's
   provenance stated. A flower-seller portrait that was a third-party web image
   (no licence, a real face) is withdrawn, with every image made from it.
+- Fidelity claims now match the evidence: the skill asks the renderer to keep
+  the subject, and the renderer still redraws it. Validation scores are labelled
+  as maintainer-scored.
 
 ## 1.0.0
 
